@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0e5a6b"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b42318"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="560" fill="#f4f7f8" rx="14"/>
+  <rect x="0" y="0" width="1120" height="44" fill="#0d2b35" rx="0"/>
+  <text x="24" y="27" fill="#ffd66b" font-size="13" font-weight="700">PRELIMINARY HEALTH INFORMATION ONLY — NOT A DIAGNOSTIC OR PRESCRIBING SYSTEM</text>
+
+  <text x="560" y="76" text-anchor="middle" font-size="22" font-weight="800" fill="#10242c">OmniMed-RAG System Architecture</text>
+  <text x="560" y="98" text-anchor="middle" font-size="13" fill="#435c66">Multimodal, Hybrid-Retrieval, NLI-Verified, Graph-Enhanced Trustworthy Medical AI Prototype</text>
+
+  <!-- Frontend Layer -->
+  <rect x="30" y="122" width="210" height="300" rx="12" fill="#ffffff" stroke="#0e5a6b" stroke-width="2"/>
+  <rect x="30" y="122" width="210" height="34" rx="10" fill="#0e5a6b"/>
+  <text x="135" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">React + Vite Frontend</text>
+  <rect x="46" y="172" width="178" height="32" rx="6" fill="#e6f2f5" stroke="#b7d8df"/>
+  <text x="135" y="192" text-anchor="middle" font-size="11" fill="#10242c">Home &amp; Question Input</text>
+  <rect x="46" y="214" width="178" height="32" rx="6" fill="#e6f2f5" stroke="#b7d8df"/>
+  <text x="135" y="234" text-anchor="middle" font-size="11" fill="#10242c">Image Review (Human Edit)</text>
+  <rect x="46" y="256" width="178" height="32" rx="6" fill="#e6f2f5" stroke="#b7d8df"/>
+  <text x="135" y="276" text-anchor="middle" font-size="11" fill="#10242c">Live Processing Status</text>
+  <rect x="46" y="298" width="178" height="32" rx="6" fill="#e6f2f5" stroke="#b7d8df"/>
+  <text x="135" y="318" text-anchor="middle" font-size="11" fill="#10242c">Results + Claim Badges</text>
+  <rect x="46" y="340" width="178" height="32" rx="6" fill="#e6f2f5" stroke="#b7d8df"/>
+  <text x="135" y="360" text-anchor="middle" font-size="11" fill="#10242c">Audit Explorer &amp; Export</text>
+  <rect x="46" y="382" width="178" height="28" rx="6" fill="#fef6e4" stroke="#f3d28f"/>
+  <text x="135" y="400" text-anchor="middle" font-size="11" font-weight="600" fill="#8a5600">Evaluation Dashboard</text>
+
+  <!-- API / Security Gate -->
+  <rect x="280" y="122" width="175" height="300" rx="12" fill="#ffffff" stroke="#b4c6cd" stroke-width="1.8"/>
+  <rect x="280" y="122" width="175" height="34" rx="10" fill="#1a7c91"/>
+  <text x="367" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">FastAPI + Security</text>
+  <rect x="296" y="172" width="143" height="44" rx="6" fill="#edf2f4" stroke="#cdd8de"/>
+  <text x="367" y="191" text-anchor="middle" font-size="11" font-weight="600" fill="#10242c">Validation &amp; Auth</text>
+  <text x="367" y="206" text-anchor="middle" font-size="10" fill="#435c66">JWT · Rate Limit · EXIF</text>
+  <rect x="296" y="228" width="143" height="44" rx="6" fill="#edf2f4" stroke="#cdd8de"/>
+  <text x="367" y="247" text-anchor="middle" font-size="11" font-weight="600" fill="#10242c">Normalizer + Lang ID</text>
+  <text x="367" y="262" text-anchor="middle" font-size="10" fill="#435c66">EN / KN / Code-Mixed</text>
+  <rect x="296" y="284" width="143" height="48" rx="6" fill="#fdecec" stroke="#f4b6b6" stroke-width="1.5"/>
+  <text x="367" y="305" text-anchor="middle" font-size="11" font-weight="700" fill="#991f1f">Red-Flag Screen</text>
+  <text x="367" y="320" text-anchor="middle" font-size="10" fill="#991f1f">12 Emergency Categories</text>
+  <rect x="296" y="344" width="143" height="62" rx="6" fill="#fef6e4" stroke="#f3d28f"/>
+  <text x="367" y="366" text-anchor="middle" font-size="11" font-weight="600" fill="#8a5600">VLM Image Module</text>
+  <text x="367" y="381" text-anchor="middle" font-size="10" fill="#8a5600">Uncertain · Non-Dx</text>
+  <text x="367" y="395" text-anchor="middle" font-size="10" fill="#8a5600">User Consent Required</text>
+
+  <!-- Hybrid Retrieval & Verification -->
+  <rect x="495" y="122" width="350" height="300" rx="12" fill="#ffffff" stroke="#0e5a6b" stroke-width="2"/>
+  <rect x="495" y="122" width="350" height="34" rx="10" fill="#0e5a6b"/>
+  <text x="670" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Retrieval, Generation &amp; Safety Verification</text>
+
+  <rect x="515" y="172" width="145" height="52" rx="6" fill="#e6f2f5" stroke="#8ec5d1"/>
+  <text x="587" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#10242c">Dense FAISS (C2/C3)</text>
+  <text x="587" y="210" text-anchor="middle" font-size="10" fill="#435c66">Frozen + Residual Adapter</text>
+
+  <rect x="680" y="172" width="145" height="52" rx="6" fill="#e6f2f5" stroke="#8ec5d1"/>
+  <text x="752" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#10242c">BM25 Lexical (C1/C3)</text>
+  <text x="752" y="210" text-anchor="middle" font-size="10" fill="#435c66">rank_bm25 Index</text>
+
+  <rect x="515" y="238" width="310" height="36" rx="6" fill="#edf2f4" stroke="#b4c6cd"/>
+  <text x="670" y="260" text-anchor="middle" font-size="11" font-weight="600" fill="#10242c">RRF Fusion (k=60) → Cross-Encoder Re-Ranking</text>
+
+  <rect x="515" y="286" width="310" height="38" rx="6" fill="#e7f6ee" stroke="#a7dfc0"/>
+  <text x="670" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6239">Cited Generator: C5 Researcher/Resolver | C7 Self-Consistency</text>
+
+  <rect x="515" y="336" width="145" height="68" rx="6" fill="#fef6e4" stroke="#f3d28f"/>
+  <text x="587" y="360" text-anchor="middle" font-size="11" font-weight="700" fill="#8a5600">Claim Extraction</text>
+  <text x="587" y="375" text-anchor="middle" font-size="10" fill="#8a5600">+ NLI Verification</text>
+  <text x="587" y="391" text-anchor="middle" font-size="9.5" fill="#8a5600">Weights: 1 / 2 / 3 / 3</text>
+
+  <rect x="680" y="336" width="145" height="68" rx="6" fill="#fdecec" stroke="#f4b6b6"/>
+  <text x="752" y="360" text-anchor="middle" font-size="11" font-weight="700" fill="#991f1f">KG Conflict Check</text>
+  <text x="752" y="375" text-anchor="middle" font-size="10" fill="#991f1f">PrimeKG-Compatible</text>
+  <text x="752" y="391" text-anchor="middle" font-size="9.5" fill="#991f1f">Contraindications &amp; Drugs</text>
+
+  <!-- Data & Storage Column -->
+  <rect x="885" y="122" width="205" height="300" rx="12" fill="#ffffff" stroke="#b4c6cd" stroke-width="1.8"/>
+  <rect x="885" y="122" width="205" height="34" rx="10" fill="#3a4f59"/>
+  <text x="987" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Storage &amp; Evaluation</text>
+  <rect x="903" y="172" width="169" height="44" rx="6" fill="#edf2f4" stroke="#cdd8de"/>
+  <text x="987" y="191" text-anchor="middle" font-size="11" font-weight="600" fill="#10242c">SQLite / PostgreSQL</text>
+  <text x="987" y="206" text-anchor="middle" font-size="10" fill="#435c66">8 Normalized Audit Tables</text>
+  <rect x="903" y="228" width="169" height="44" rx="6" fill="#edf2f4" stroke="#cdd8de"/>
+  <text x="987" y="247" text-anchor="middle" font-size="11" font-weight="600" fill="#10242c">Medical Corpus &amp; Indexes</text>
+  <text x="987" y="262" text-anchor="middle" font-size="10" fill="#435c66">FAISS · BM25 · Adapter</text>
+  <rect x="903" y="284" width="169" height="44" rx="6" fill="#edf2f4" stroke="#cdd8de"/>
+  <text x="987" y="303" text-anchor="middle" font-size="11" font-weight="600" fill="#10242c">Biomedical Graph</text>
+  <text x="987" y="318" text-anchor="middle" font-size="10" fill="#435c66">JSON / Neo4j Cypher</text>
+  <rect x="903" y="340" width="169" height="66" rx="6" fill="#e6f2f5" stroke="#b7d8df"/>
+  <text x="987" y="362" text-anchor="middle" font-size="11" font-weight="600" fill="#0e5a6b">Evaluation Suite</text>
+  <text x="987" y="378" text-anchor="middle" font-size="9.5" fill="#435c66">450 CH · 150 Derm · 120 Triage</text>
+  <text x="987" y="393" text-anchor="middle" font-size="9.5" fill="#435c66">Exact McNemar · Bootstrap CI</text>
+
+  <!-- Selective Abstention & Escalation Bar -->
+  <rect x="280" y="454" width="565" height="62" rx="10" fill="#0d2b35"/>
+  <text x="562" y="479" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Selective Abstention &amp; Final Response Gate (C6)</text>
+  <text x="562" y="500" text-anchor="middle" font-size="11" fill="#cfe2e8">Supported · Partially supported · Contradicted · Unresolved · Emergency escalation · Abstained</text>
+
+  <rect x="885" y="454" width="205" height="62" rx="10" fill="#e7f6ee" stroke="#a7dfc0" stroke-width="1.5"/>
+  <text x="987" y="480" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6239">Audit Log (Redacted)</text>
+  <text x="987" y="499" text-anchor="middle" font-size="10" fill="#0f6239">Claims · KG · H_w · Latency</text>
+
+  <!-- Arrows -->
+  <line x1="240" y1="270" x2="278" y2="270" stroke="#0e5a6b" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="455" y1="250" x2="493" y2="250" stroke="#0e5a6b" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="845" y1="270" x2="883" y2="270" stroke="#0e5a6b" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="367" y1="332" x2="367" y2="452" stroke="#b42318" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowRed)"/>
+  <text x="374" y="438" font-size="9.5" font-weight="700" fill="#b42318">Immediate Bypass</text>
+  <line x1="670" y1="422" x2="670" y2="452" stroke="#0e5a6b" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="845" y1="485" x2="883" y2="485" stroke="#0e5a6b" stroke-width="2.2" marker-end="url(#arrow)"/>
+</svg>

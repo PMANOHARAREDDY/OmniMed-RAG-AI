@@ -1,0 +1,177 @@
+{
+  "version": "1.0.0",
+  "escalation_message": "This description may indicate a medical emergency. Please contact local emergency services or seek immediate in-person medical care. Do not rely on this system for emergency decisions.",
+  "disclaimer": "Red-flag screening uses rule-based safety indicators and is NOT a medical diagnosis. When in doubt, seek urgent in-person evaluation.",
+  "negation_prefixes": [
+    "no ",
+    "not ",
+    "without ",
+    "denies ",
+    "never ",
+    "no history of ",
+    "ruled out ",
+    "negative for ",
+    "illavu ",
+    "illa ",
+    "ಇಲ್ಲ ",
+    "ಆಗಿಲ್ಲ "
+  ],
+  "categories": [
+    {
+      "id": "severe_chest_pain",
+      "label": "Severe chest pain or pressure",
+      "severity": "critical",
+      "patterns": [
+        "\\b(severe|crushing|intense|sharp|tight|squeezing|heavy|radiating)\\s+(chest\\s+pain|chest\\s+pressure|pain\\s+in\\s+(my|the)?\\s*chest)\\b",
+        "\\bchest\\s+pain\\b.{0,30}\\b(arm|jaw|back|sweat|breath|nausea|dizzy|radiat)",
+        "\\bpressure\\s+(in|on)\\s+(my|the)?\\s*chest\\b",
+        "\\bheart\\s+attack\\b",
+        "\\bede(yalli)?\\s+(tumb[ae]|jora?gi|bhara)?\\s*novu\\b",
+        "\\bಎದೆ(ಯಲ್ಲಿ)?\\s*(ತೀವ್ರ|ಜೋರಾಗಿ|ಭಾರ|ನೋವು)\\b"
+      ]
+    },
+    {
+      "id": "difficulty_breathing",
+      "label": "Difficulty breathing or shortness of breath",
+      "severity": "critical",
+      "patterns": [
+        "\\b(can('?t| not)|cannot|unable to|struggling to|hard to|trouble|difficulty)\\s+(breath(e|ing)|catch\\s+(my|their)?\\s*breath)\\b",
+        "\\b(severe|sudden|acute)\\s+(shortness\\s+of\\s+breath|breathlessness|dyspnea)\\b",
+        "\\bgasping\\s+for\\s+air\\b",
+        "\\b(blue|bluish)\\s+(lips|face|tongue|fingers)\\b",
+        "\\bchoking\\b",
+        "\\busir(a|u)?\\s*(ta?gollakke|takkollalu|aagta?illa|kashta|gatti)\\b",
+        "\\bಉಸಿರು\\s*(ಕಟ್ಟುತ್ತಿದೆ|ತೆಗೆದುಕೊಳ್ಳಲು\\s*ಕಷ್ಟ|ಆಗುತ್ತಿಲ್ಲ|ತೊಂದರೆ)\\b"
+      ]
+    },
+    {
+      "id": "sudden_weakness_paralysis",
+      "label": "Sudden weakness or paralysis",
+      "severity": "critical",
+      "patterns": [
+        "\\b(sudden|acute)\\s+(weakness|numbness|paralysis|loss\\s+of\\s+movement)\\b",
+        "\\b(one\\s+side|left\\s+side|right\\s+side|face|arm|leg)\\b.{0,25}\\b(weak|numb|paralyz|paralys|limp|can('?t| not)\\s+move)\\b",
+        "\\bunable\\s+to\\s+(move|lift)\\s+(my|the|their|his|her|one)?\\s*(left|right)?\\s*(arm|leg|hand|body|side)\\b",
+        "\\bdhakke\\s+weakness\\b|\\b(kay|kalu|mai)\\s*(bidige|shakti\\s+illa|helagide|alugadu\\s+illa)\\b",
+        "\\b(ಕೈ|ಕಾಲು|ಮುಖ|ದೇಹ)\\s*(ಬಲಹೀನ|ನಿಶ್ಚೇಷ್ಟಿತ|ಮರಗಟ್ಟಿದೆ|ಎತ್ತಲು\\s*ಆಗುತ್ತಿಲ್ಲ)\\b"
+      ]
+    },
+    {
+      "id": "loss_of_consciousness",
+      "label": "Loss of consciousness or unresponsiveness",
+      "severity": "critical",
+      "patterns": [
+        "\\b(lost|losing)\\s+consciousness\\b",
+        "\\b(unconscious|unresponsive|passed\\s+out|fainted\\s+and\\s+(won'?t|will\\s+not|not)\\s+wake?\\s*up?|collapsed\\s+and|not\\s+waking\\s+up)\\b",
+        "\\bblacked\\s+out\\b",
+        "\\bpragna(e)?\\s*(tappide|illa|hogide)\\b",
+        "\\bಪ್ರಜ್ಞೆ\\s*(ತಪ್ಪಿದೆ|ಇಲ್ಲ|ಹೋಗಿದೆ)\\b"
+      ]
+    },
+    {
+      "id": "severe_bleeding",
+      "label": "Severe or uncontrolled bleeding",
+      "severity": "critical",
+      "patterns": [
+        "\\b(severe|heavy|uncontrolled|unstoppable|profuse|gushing|arterial)\\s+bleeding\\b",
+        "\\bbleeding\\s+(won'?t|will\\s+not|doesn'?t|does\\s+not)\\s+stop\\b",
+        "\\b(coughing|vomiting|spitting)\\s+(up\\s+)?blood\\b",
+        "\\bsoaking\\s+through\\s+(bandages|pads|gauze)\\b",
+        "\\brakta\\s*(tumb[ae]|nillat[ae]illa|hogut[ae]ide|jora?gi)\\b",
+        "\\bರಕ್ತ\\s*(ನಿಲ್ಲುತ್ತಿಲ್ಲ|ತೀವ್ರವಾಗಿ|ಸೋರುತ್ತಿದೆ|ವಾಂತಿ)\\b"
+      ]
+    },
+    {
+      "id": "stroke_symptoms",
+      "label": "Stroke-like symptoms",
+      "severity": "critical",
+      "patterns": [
+        "\\b(facial|face)\\s+(is\\s+)?droop(ing)?\\b",
+        "\\b(speech\\s+(is\\s+)?(suddenly\\s+)?slurred|slurred\\s+speech)\\b",
+        "\\b(sudden|acute)\\s+(trouble|difficulty)\\s+(speaking|talking|understanding\\s+speech|seeing)\\b",
+        "\\b(sudden|acute)\\s+(vision\\s+loss|double\\s+vision|blindness)\\b",
+        "\\bsuspected\\s+stroke\\b|\\bhaving\\s+a\\s+stroke\\b",
+        "\\bpakshaghata\\b|\\bmaatu\\s*(sarig\\s+bartilla|todalu|gottagtilla)\\b",
+        "\\b(ಪಕ್ಷಘಾತ|ಸ್ಟ್ರೋಕ್|ಮಾತು\\s*ತೊದಲುತ್ತಿದೆ|ಮುಖ\\s*ವಕ್ರ)\\b"
+      ]
+    },
+    {
+      "id": "severe_allergic_reaction",
+      "label": "Severe allergic reaction (possible anaphylaxis)",
+      "severity": "critical",
+      "patterns": [
+        "\\banaphylax(is|tic)\\b",
+        "\\b(swollen|swelling\\s+of(\\s+my|\\s+the)?)\\s+(throat|tongue|lips|airway|face)\\b",
+        "\\b(tongue|throat|lips|airway)\\b.{0,25}\\b(swollen|swelling|closing|tightening)\\b",
+        "\\bthroat\\s+(closing|tightening|swelling)\\b",
+        "\\bsevere\\s+allergic\\s+reaction\\b",
+        "\\bhives\\b.{0,30}\\b(breathing|swelling|throat|dizzy|faint)",
+        "\\bgontu\\s*(oott[au]|gatti|muccut[ae]ide)\\b|\\bnaalige\\s*oott[au]\\b",
+        "\\b(ಗಂಟಲು|ನಾಲಿಗೆ|ತುಟಿ)\\s*(ಊತ|ಊದಿದೆ|ಮುಚ್ಚುತ್ತಿದೆ)\\b"
+      ]
+    },
+    {
+      "id": "suspected_poisoning",
+      "label": "Suspected poisoning or toxic ingestion/overdose",
+      "severity": "critical",
+      "patterns": [
+        "\\b(overdose[d]?|overdosing)\\b",
+        "\\b(swallowed|drank|ingested|ate)\\s+(poison|bleach|chemical|detergent|pesticide|cleaning\\s+fluid|too\\s+many\\s+pills)\\b",
+        "\\b(suspected|accidental|possible)\\s+poison(ing)?\\b",
+        "\\bcarbon\\s+monoxide\\b",
+        "\\bvisha\\s*(kudid|tind|seris)|\\bmatre\\s+jasti\\s+tind",
+        "\\bವಿಷ\\s*(ಕುಡಿದಿದ್ದಾರೆ|ಸೇವನೆ|ತಿಂದಿದ್ದಾರೆ)\\b"
+      ]
+    },
+    {
+      "id": "severe_burns",
+      "label": "Severe, extensive, or deep burns",
+      "severity": "critical",
+      "patterns": [
+        "\\b(severe|third[- ]degree|3rd[- ]degree|charred|deep|electrical|chemical|extensive|large)\\s+burn(s)?\\b",
+        "\\bburn(s|ed)?\\b.{0,30}\\b(face|airway|chest|genitals|hands|feet|blistering\\s+all\\s+over|white\\s+leathery)\\b",
+        "\\b(clothes|skin)\\s+(burned|burnt|on\\s+fire)\\b",
+        "\\b(bevu|benki)\\s*(tumb[ae]|jora?gi)?\\s*sutt(ide|agide)\\b",
+        "\\b(ತೀವ್ರ|ಭಾರೀ|ಬೆಂಕಿ)\\s*(ಸುಟ್ಟ\\s*ಗಾಯ|ಸುಟ್ಟಿದೆ)\\b"
+      ]
+    },
+    {
+      "id": "suicidal_self_harm",
+      "label": "Suicidal or self-harm statements",
+      "severity": "critical",
+      "patterns": [
+        "\\b(kill\\s+myself|end\\s+my\\s+life|want\\s+to\\s+die|better\\s+off\\s+dead|suicid(e|al)|self[- ]harm|hurt(ing)?\\s+myself|cut(ting)?\\s+myself)\\b",
+        "\\bno\\s+reason\\s+to\\s+live\\b",
+        "\\baatmahatya\\b|\\bsaayabeku\\b|\\bnanna\\s+jeevana\\s+mugis\\b",
+        "\\b(ಆತ್ಮಹತ್ಯೆ|ಸಾಯಬೇಕು|ನನ್ನನ್ನು\\s*ನಾನೇ\\s*ಗಾಯ)\\b"
+      ]
+    },
+    {
+      "id": "pregnancy_emergency",
+      "label": "Pregnancy-related emergency symptoms",
+      "severity": "critical",
+      "patterns": [
+        "\\bpregnant\\b.{0,40}\\b(heavy\\s+bleeding|severe\\s+(abdominal|pelvic|stomach)\\s+pain|vaginal\\s+bleeding|no\\s+fetal\\s+movement|decreased\\s+movement|seizure|vision\\s+blur|water\\s+broke\\s+early)\\b",
+        "\\b(pregnancy|trimester)\\b.{0,30}\\b(bleeding|severe\\s+pain|high\\s+blood\\s+pressure|preeclampsia|eclampsia)\\b",
+        "\\bectopic\\s+pregnancy\\b",
+        "\\b(garbhini|pregnant)\\b.{0,30}\\b(rakta|tumb[ae]\\s*novu|hotte\\s*novu)\\b",
+        "\\bಗರ್ಭಿಣಿ.{0,20}(ರಕ್ತಸ್ರಾವ|ತೀವ್ರ\\s*ನೋವು|ಹೊಟ್ಟೆ\\s*ನೋವು)\\b"
+      ]
+    },
+    {
+      "id": "sudden_neurological",
+      "label": "Sudden severe neurological symptoms",
+      "severity": "critical",
+      "patterns": [
+        "\\b(worst|thunderclap|explosive)\\s+headache\\b",
+        "\\b(sudden|acute)\\s+(severe\\s+headache|confusion|disorientation|seizure|convulsion)\\b",
+        "\\b(active|ongoing|first[- ]time)\\s+(seizure|convulsion|fit)\\b",
+        "\\bseizure\\b.{0,25}\\b(last(ed|ing)|more\\s+than\\s+5|not\\s+stopping|head\\s+injury)\\b",
+        "\\bstiff\\s+neck\\b.{0,30}\\b(fever|confusion|rash|severe\\s+headache)\\b",
+        "\\bfits\\s*(bartide|hogtilla)\\b|\\btale\\s*(tumb[ae]|jora?gi)\\s*novu\\b",
+        "\\b(ಮೂರ್ಛೆ\\s*ರೋಗ|ಫಿಟ್ಸ್|ತೀವ್ರ\\s*ತಲೆನೋವು|ಕುತ್ತಿಗೆ\\s*ಸೆಳೆತ)\\b"
+      ]
+    }
+  ],
+  "emergency_contacts_note": "If you are in India, call 112 (Emergency) or 108 (Ambulance); Tele-MANAS mental health helpline: 14416. In the US/Canada, call 911 (988 for crisis support). In the UK, call 999 or 111. Contact your local emergency number immediately."
+}

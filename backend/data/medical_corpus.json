@@ -1,0 +1,702 @@
+[
+  {
+    "passage_id": "P001",
+    "source_id": "MEDLINE-DERM-001",
+    "source_title": "MedlinePlus Reference Summary: Atopic Dermatitis (Eczema)",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://medlineplus.gov/eczema.html",
+    "domain": "dermatology",
+    "keywords": ["eczema", "atopic dermatitis", "dry skin", "itchy rash", "moisturizer", "emollient", "fragrance-free", "hydrocortisone"],
+    "text": "Atopic dermatitis (eczema) commonly causes dry, itchy, inflamed skin patches, often in skin folds such as the elbows, behind the knees, or on the cheeks. Gentle daily skin care using thick fragrance-free moisturizers or ointments helps restore the skin barrier and reduce itching. Low-strength over-the-counter topical hydrocortisone may help short-term flares in mild cases when used as directed on the label, though persistent, oozing, or spreading rashes should be evaluated by a healthcare professional."
+  },
+  {
+    "passage_id": "P002",
+    "source_id": "NHS-DERM-002",
+    "source_title": "NHS Consumer Health Guide: Contact Dermatitis",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/contact-dermatitis/",
+    "domain": "dermatology",
+    "keywords": ["contact dermatitis", "allergic rash", "irritant", "soap", "detergent", "nickel", "plant rash", "blisters"],
+    "text": "Contact dermatitis is a localized itchy or scaly rash triggered by direct contact with an irritant such as harsh soaps, detergents, solvents, or an allergen such as nickel, fragrances, or certain plants. Identifying and avoiding the triggering substance is the primary management step. Cool compresses and bland emollients may soothe discomfort while the skin recovers. Seek medical advice if the rash covers a large area, involves the face or genitals, or shows signs of infection such as pus or increasing warmth."
+  },
+  {
+    "passage_id": "P003",
+    "source_id": "CDC-DERM-003",
+    "source_title": "CDC Public Health Summary: Fungal Skin Infections (Ringworm / Tinea)",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/ringworm/",
+    "domain": "dermatology",
+    "keywords": ["ringworm", "tinea", "fungal rash", "ring-shaped", "scaly border", "antifungal", "clotrimazole", "steroid warning"],
+    "text": "Ringworm (tinea corporis) is a common fungal skin infection that often appears as an itchy, ring-shaped scaly patch with a clearer center and raised border. Over-the-counter topical antifungal creams such as clotrimazole, miconazole, or terbinafine are generally used for mild superficial cases according to package directions. Topical corticosteroid creams alone are not recommended for suspected fungal infections because steroids can mask inflammation and worsen or spread the fungal rash."
+  },
+  {
+    "passage_id": "P004",
+    "source_id": "DERMNET-004",
+    "source_title": "DermNet Consumer Overview: Urticaria (Hives)",
+    "source_type": "dermatology_reference",
+    "source_url": "https://dermnetnz.org/topics/urticaria-an-overview",
+    "domain": "dermatology",
+    "keywords": ["hives", "urticaria", "raised welts", "wheals", "itchy bumps", "antihistamine", "cetirizine", "loratadine"],
+    "text": "Hives (urticaria) present as raised, itchy, transient welts that often change shape or fade within hours while new welts appear elsewhere. Mild cases may improve with trigger avoidance, cool compresses, and non-drowsy over-the-counter oral antihistamines such as cetirizine or loratadine when appropriate for the individual. However, hives accompanied by lip, tongue, or throat swelling, wheezing, dizziness, or breathing difficulty may indicate anaphylaxis and require immediate emergency care."
+  },
+  {
+    "passage_id": "P005",
+    "source_id": "MEDLINE-DERM-005",
+    "source_title": "MedlinePlus Reference Summary: Psoriasis",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://medlineplus.gov/psoriasis.html",
+    "domain": "dermatology",
+    "keywords": ["psoriasis", "silvery scale", "plaque", "elbow", "knee", "scalp", "thick patch", "chronic"],
+    "text": "Psoriasis is a chronic immune-mediated skin condition that frequently presents with well-demarcated thickened plaques covered by silvery-white scales, commonly on the scalp, elbows, knees, or lower back. Regular moisturizing, gentle cleansing, and avoiding harsh scratching can reduce irritation. Because psoriasis shares visual features with eczema and fungal infections, a visual image alone cannot confirm the condition; evaluation by a clinician or dermatologist is needed for accurate diagnosis and tailored treatment."
+  },
+  {
+    "passage_id": "P006",
+    "source_id": "CDC-DERM-006",
+    "source_title": "CDC Clinical Consumer Summary: Cellulitis Warning Signs",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/cellulitis/",
+    "domain": "dermatology",
+    "keywords": ["cellulitis", "spreading redness", "warm skin", "swelling", "tender", "fever", "skin infection", "pus"],
+    "text": "Cellulitis is a bacterial infection of the deeper layers of skin characterized by redness, swelling, warmth, and tenderness that often expands over hours to days. Fever, chills, red streaks, or rapidly spreading redness require prompt in-person medical evaluation because oral or intravenous prescription antibiotics may be necessary. Over-the-counter creams alone do not treat deeper bacterial skin infections."
+  },
+  {
+    "passage_id": "P007",
+    "source_id": "NIAMS-DERM-007",
+    "source_title": "NIH NIAMS Overview: Acne Vulgaris",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.niams.nih.gov/health-topics/acne",
+    "domain": "dermatology",
+    "keywords": ["acne", "pimples", "blackheads", "whiteheads", "benzoyl peroxide", "salicylic acid", "oily skin"],
+    "text": "Acne occurs when hair follicles become clogged with oil and dead skin cells, leading to blackheads, whiteheads, or inflamed bumps. Gentle washing once or twice daily with a mild cleanser and avoiding picking or squeezing lesions can limit irritation and scarring. Over-the-counter benzoyl peroxide or salicylic acid products may help mild acne, though they can cause dryness and sun sensitivity; severe, painful, or scarring acne should be assessed by a clinician."
+  },
+  {
+    "passage_id": "P008",
+    "source_id": "CDC-DERM-008",
+    "source_title": "CDC Public Health Summary: Shingles (Herpes Zoster)",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/shingles/",
+    "domain": "dermatology",
+    "keywords": ["shingles", "herpes zoster", "one-sided rash", "blisters", "burning pain", "tingling", "antiviral"],
+    "text": "Shingles (herpes zoster) is caused by reactivation of the varicella-zoster virus and typically causes burning, tingling, or pain followed by a band-like blistering rash on one side of the body or face. Early medical evaluation is important because prescription antiviral therapy is most effective when started promptly after rash onset. A rash near the eye or nose requires urgent same-day assessment to protect vision."
+  },
+  {
+    "passage_id": "P009",
+    "source_id": "NHS-DERM-009",
+    "source_title": "NHS Guide: Minor Burns and Scalds First Aid",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "domain": "dermatology",
+    "keywords": ["minor burn", "scald", "cool running water", "ice", "butter", "toothpaste", "blister", "first aid"],
+    "text": "For minor superficial burns, immediately hold the affected area under cool (not ice-cold) running water for about 20 minutes, remove tight jewelry near the area before swelling develops, and cover loosely with clean non-fluffy dressing or cling film. Do not apply ice, butter, oil, ghee, or toothpaste to a burn, as these trap heat or damage tissue and raise infection risk. Do not intentionally pop intact blisters. Deep, large, electrical, chemical, or facial burns require emergency medical care."
+  },
+  {
+    "passage_id": "P010",
+    "source_id": "AAD-DERM-010",
+    "source_title": "Consumer Dermatology Safety Guide: Limitations of Skin Photos",
+    "source_type": "safety_guidance",
+    "source_url": "https://www.aad.org/public",
+    "domain": "dermatology",
+    "keywords": ["image limitation", "photo", "skin lesion", "mole", "melanoma", "ABCDE", "lighting", "diagnosis"],
+    "text": "Photographs of skin conditions are strongly affected by lighting, camera angle, skin tone, focus, and lack of tactile context such as warmth, firmness, or scale depth. Similar-appearing red or scaly patches can represent completely different conditions including eczema, psoriasis, fungal infection, drug reaction, or cutaneous malignancy. For any changing mole showing asymmetry, irregular border, multiple colors, increasing diameter, or evolving shape (ABCDE features), consult a licensed clinician in person."
+  },
+  {
+    "passage_id": "P011",
+    "source_id": "WHO-FEVER-011",
+    "source_title": "WHO Consumer Guidance: Viral Fever and General Self-Care",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.who.int/",
+    "domain": "infectious_disease",
+    "keywords": ["fever", "jvara", "viral fever", "fluids", "rest", "sponge", "hydration", "high temperature"],
+    "text": "Mild to moderate fever in adults often accompanies self-limited viral infections such as the common cold or seasonal flu. Supportive care focuses on adequate rest, drinking plenty of fluids or oral rehydration solutions, wearing light clothing, and monitoring temperature and symptoms. Seek prompt medical evaluation if fever persists beyond 3 days, exceeds 39.4 C (103 F), is accompanied by rash, stiff neck, confusion, shortness of breath, severe headache, or occurs in infants, older adults, or immunocompromised individuals."
+  },
+  {
+    "passage_id": "P012",
+    "source_id": "CDC-FLU-012",
+    "source_title": "CDC Public Health Summary: Common Cold vs Influenza",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/flu/",
+    "domain": "infectious_disease",
+    "keywords": ["common cold", "flu", "influenza", "viral URI", "antibiotics", "cough", "sore throat", "runny nose"],
+    "text": "The common cold and influenza are caused by viruses and share symptoms such as runny nose, sore throat, cough, and fatigue, though influenza more often causes abrupt fever and body aches. Antibiotics treat bacterial infections and are NOT effective for viral colds or flu; unnecessary antibiotic use promotes antimicrobial resistance and side effects. Supportive measures include rest, warm fluids, saline nasal sprays, and honey for cough in adults and children over 1 year old."
+  },
+  {
+    "passage_id": "P013",
+    "source_id": "CDC-PEDS-013",
+    "source_title": "CDC Safety Advisory: Honey and Infant Botulism",
+    "source_type": "safety_guidance",
+    "source_url": "https://www.cdc.gov/botulism/",
+    "domain": "pediatrics",
+    "keywords": ["honey", "infant", "baby", "under 1 year", "botulism", "cough"],
+    "text": "Never give honey to infants younger than 12 months (1 year) old, even in small amounts for cough or soothing. Honey can contain Clostridium botulinum spores that may cause infant botulism, a rare but potentially life-threatening illness. For adults and children older than 1 year, a spoonful of honey can help soothe minor acute cough symptoms."
+  },
+  {
+    "passage_id": "P014",
+    "source_id": "WHO-DENGUE-014",
+    "source_title": "WHO Fact Sheet: Dengue Warning Signs and Pain Reliever Safety",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "domain": "infectious_disease",
+    "keywords": ["dengue", "mosquito fever", "platelets", "bleeding risk", "NSAID", "ibuprofen", "aspirin", "acetaminophen", "paracetamol"],
+    "text": "In suspected dengue fever, supportive care includes rest, careful oral hydration, and consulting a physician for blood-count monitoring if needed. Avoid aspirin, ibuprofen, and other NSAIDs in suspected dengue because they increase bleeding risk and can worsen gastritis or thrombocytopenia. Acetaminophen (paracetamol) is generally preferred for fever comfort only within safe label limits and after checking liver health. Warning signs requiring urgent hospital care include severe abdominal pain, persistent vomiting, bleeding gums or nose, rapid breathing, lethargy, or restlessness."
+  },
+  {
+    "passage_id": "P015",
+    "source_id": "CDC-COVID-015",
+    "source_title": "CDC Respiratory Illness Guidance: COVID-19 Home Care",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/respiratory-viruses/",
+    "domain": "infectious_disease",
+    "keywords": ["covid", "coronavirus", "respiratory", "isolation", "pulse oximeter", "cough", "fever", "test"],
+    "text": "People with mild viral respiratory symptoms such as cough, fever, congestion, or sore throat can consider home testing for COVID-19 or influenza, especially if they are at higher risk of severe illness and may benefit from early clinician-prescribed antivirals. Rest, hydration, ventilation, and avoiding close contact while symptomatic help reduce transmission. Trouble breathing, persistent chest pain or pressure, new confusion, inability to stay awake, or pale, gray, or bluish lips or nail beds require emergency care."
+  },
+  {
+    "passage_id": "P016",
+    "source_id": "FDA-MED-016",
+    "source_title": "FDA Drug Facts Summary: Acetaminophen (Paracetamol) Liver Safety",
+    "source_type": "medication_safety",
+    "source_url": "https://www.fda.gov/drugs/information-consumers-and-patients-drugs/acetaminophen",
+    "domain": "medication_safety",
+    "keywords": ["acetaminophen", "paracetamol", "tylenol", "dolo", "crocin", "liver", "alcohol", "maximum dose", "4000 mg", "overdose"],
+    "text": "Acetaminophen (paracetamol) helps reduce mild-to-moderate pain and fever when taken strictly according to product labeling. Because many combination cold, flu, and pain medicines contain acetaminophen, taking multiple products together can cause accidental overdose and severe liver injury. Adults with standard liver function should follow the package label and never exceed the stated maximum daily limit of 4,000 mg from all sources combined; many clinicians advise lower limits (such as 3,000 mg/day or less) for regular use, lower body weight, alcohol intake, or liver disease. Personalized dosing requires a pharmacist or clinician."
+  },
+  {
+    "passage_id": "P017",
+    "source_id": "FDA-MED-017",
+    "source_title": "FDA Drug Safety Communication: Ibuprofen and NSAID Precautions",
+    "source_type": "medication_safety",
+    "source_url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fda-drug-safety-communication-fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later",
+    "domain": "medication_safety",
+    "keywords": ["ibuprofen", "nsaid", "naproxen", "diclofenac", "pregnancy", "kidney disease", "ulcer", "blood thinner", "warfarin", "stomach bleeding"],
+    "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs) such as ibuprofen, naproxen, and diclofenac relieve pain and inflammation, but they carry important contraindications and risks. They should be avoided in pregnancy at 20 weeks or later (especially the third trimester) because of fetal kidney and heart-vessel risks, and used with caution or avoided in people with chronic kidney disease, peptic ulcer history, severe heart failure, dehydration, or concurrent blood thinners (anticoagulants) due to bleeding risk. Always read the Drug Facts label and consult a clinician or pharmacist before use."
+  },
+  {
+    "passage_id": "P018",
+    "source_id": "CDC-MED-018",
+    "source_title": "CDC/FDA Safety Warning: Aspirin and Reye's Syndrome",
+    "source_type": "medication_safety",
+    "source_url": "https://www.cdc.gov/",
+    "domain": "medication_safety",
+    "keywords": ["aspirin", "children", "teenager", "reye syndrome", "viral fever", "flu", "chickenpox", "pediatric"],
+    "text": "Aspirin should NOT be given to children or teenagers recovering from viral illnesses such as influenza, chickenpox, or viral fever because it is associated with Reye's syndrome, a rare but serious condition causing swelling in the liver and brain. Parents should check combination OTC labels carefully for salicylates and consult a pediatrician or pharmacist for appropriate fever or pain options."
+  },
+  {
+    "passage_id": "P019",
+    "source_id": "FDA-MED-019",
+    "source_title": "FDA Safety Summary: Benzocaine Oral Gels in Infants",
+    "source_type": "medication_safety",
+    "source_url": "https://www.fda.gov/drugs/",
+    "domain": "medication_safety",
+    "keywords": ["benzocaine", "teething gel", "infant", "methemoglobinemia", "young children"],
+    "text": "Over-the-counter oral products containing benzocaine should NOT be used for teething pain in infants or children younger than 2 years old because of the risk of methemoglobinemia, a dangerous blood-oxygen condition. Safe soothing alternatives for teething discomfort include gently rubbing the gums with a clean finger or offering a chilled (not frozen solid) teething ring."
+  },
+  {
+    "passage_id": "P020",
+    "source_id": "NHS-MED-020",
+    "source_title": "NHS Consumer Guidance: Antihistamines and Sedation Precautions",
+    "source_type": "medication_safety",
+    "source_url": "https://www.nhs.uk/conditions/antihistamines/",
+    "domain": "medication_safety",
+    "keywords": ["antihistamine", "diphenhydramine", "chlorpheniramine", "cetirizine", "drowsy", "driving", "alcohol", "allergy"],
+    "text": "First-generation antihistamines such as diphenhydramine or chlorpheniramine commonly cause significant drowsiness and impaired alertness, so people taking them should avoid driving, operating machinery, or drinking alcohol. Second-generation antihistamines such as loratadine or fexofenadine are generally less sedating for most adults. Check with a pharmacist regarding interactions with other sedating medicines, glaucoma, or prostate enlargement."
+  },
+  {
+    "passage_id": "P021",
+    "source_id": "WHO-GI-021",
+    "source_title": "WHO Consumer Guide: Acute Diarrhea and Oral Rehydration Salts (ORS)",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "domain": "gastrointestinal",
+    "keywords": ["diarrhea", "loose motion", "dehydration", "ORS", "oral rehydration", "vomiting", "electrolytes", "zinc"],
+    "text": "Acute mild-to-moderate diarrhea often results from viral gastroenteritis or foodborne irritation, and preventing dehydration is the top priority. Sipping properly mixed Oral Rehydration Salts (ORS) prepared with clean water helps replace lost fluids and electrolytes safely. Seek prompt medical attention for signs of significant dehydration (very dark urine, little or no urination, dizziness on standing, extreme thirst, confusion), bloody stool, high fever, persistent vomiting preventing fluid intake, or diarrhea lasting more than a few days."
+  },
+  {
+    "passage_id": "P022",
+    "source_id": "NIDDK-GI-022",
+    "source_title": "NIH NIDDK Overview: Acid Reflux (GERD) and Heartburn",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults",
+    "domain": "gastrointestinal",
+    "keywords": ["acid reflux", "heartburn", "GERD", "acidity", "burning chest", "antacid", "spicy food", "after meals"],
+    "text": "Mild acid reflux or heartburn often feels like a burning sensation behind the breastbone after large, fatty, or spicy meals or when lying flat soon after eating. Lifestyle measures include smaller meals, avoiding eating 2 to 3 hours before bedtime, elevating the head of the bed, and limiting trigger foods. Over-the-counter antacids can provide brief relief for occasional symptoms. However, severe, squeezing, or radiating chest discomfort, sweating, or shortness of breath should never be dismissed as acidity and requires emergency evaluation to rule out cardiac causes."
+  },
+  {
+    "passage_id": "P023",
+    "source_id": "NIDDK-GI-023",
+    "source_title": "NIH NIDDK Overview: Constipation Self-Care",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation",
+    "domain": "gastrointestinal",
+    "keywords": ["constipation", "hard stool", "fiber", "hydration", "laxative", "bowel movement"],
+    "text": "Occasional constipation may improve with gradual increases in dietary fiber (fruits, vegetables, whole grains), adequate daily fluid intake, regular physical activity, and responding promptly to the urge to have a bowel movement. Short-term gentle laxatives may be discussed with a pharmacist if lifestyle measures fall short. Consult a clinician for persistent constipation, unexplained weight loss, blood in the stool, or severe abdominal pain."
+  },
+  {
+    "passage_id": "P024",
+    "source_id": "NINDS-NEURO-024",
+    "source_title": "NIH NINDS Overview: Tension-Type Headache",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.ninds.nih.gov/health-information/disorders/headache",
+    "domain": "neurology",
+    "keywords": ["tension headache", "headache", "tale novu", "band-like", "stress", "screen strain", "hydration", "sleep"],
+    "text": "Tension-type headaches typically cause mild-to-moderate, dull, steady band-like pressure on both sides of the head without severe nausea or neurological deficits. Rest in a quiet environment, hydration, gentle neck stretching, regular sleep, and screen-break habits often help. Overuse of OTC pain relievers more than a few days per week can trigger medication-overuse headaches. Seek immediate emergency care for any sudden 'thunderclap' worst headache of life, headache after head injury, or headache with fever, stiff neck, confusion, vision loss, or weakness."
+  },
+  {
+    "passage_id": "P025",
+    "source_id": "NINDS-NEURO-025",
+    "source_title": "NIH NINDS Overview: Migraine Basics",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.ninds.nih.gov/health-information/disorders/migraine",
+    "domain": "neurology",
+    "keywords": ["migraine", "throbbing", "one-sided headache", "light sensitivity", "nausea", "aura", "photophobia"],
+    "text": "Migraine episodes commonly present with recurring moderate-to-severe throbbing head pain, often on one side, accompanied by sensitivity to light or sound, nausea, and occasionally temporary visual aura before pain starts. Resting in a dark quiet room, applying a cool compress, and keeping a trigger diary (sleep changes, dehydration, skipped meals, stress) can assist care planning with a clinician. New-onset severe headaches, sudden neurological deficits, or significant change in headache pattern warrant prompt medical evaluation."
+  },
+  {
+    "passage_id": "P026",
+    "source_id": "AHA-CARDIO-026",
+    "source_title": "AHA Consumer Health Overview: High Blood Pressure (Hypertension)",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.heart.org/en/health-topics/high-blood-pressure",
+    "domain": "cardiovascular",
+    "keywords": ["blood pressure", "hypertension", "BP", "salt", "sodium", "DASH", "exercise", "monitoring"],
+    "text": "High blood pressure (hypertension) usually causes no noticeable symptoms, so accurate measurement with a validated cuff is essential. Lifestyle habits supporting healthy blood pressure include lowering sodium intake, eating potassium-rich vegetables and fruits, regular moderate physical activity, maintaining a healthy weight, limiting alcohol, and avoiding tobacco. People prescribed blood-pressure medications should never stop or adjust doses without consulting their clinician. Very high readings accompanied by chest pain, shortness of breath, vision changes, or numbness require urgent care."
+  },
+  {
+    "passage_id": "P027",
+    "source_id": "AHA-CARDIO-027",
+    "source_title": "AHA Warning Signs: Heart Attack vs Benign Chest Wall Pain",
+    "source_type": "safety_guidance",
+    "source_url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+    "domain": "cardiovascular",
+    "keywords": ["chest pain", "chest soreness", "muscle strain", "heart attack", "emergency", "jaw pain", "arm pain"],
+    "text": "Mild, brief chest wall soreness that starts after lifting weights or twisting and is sharply reproducible by pressing a specific tender rib spot can stem from musculoskeletal strain. However, consumer-health tools CANNOT safely rule out heart attack or other urgent cardiac conditions from text alone. Any new, severe, squeezing, heavy, or radiating chest pain, or chest discomfort with shortness of breath, cold sweats, nausea, or dizziness requires immediate emergency medical evaluation."
+  },
+  {
+    "passage_id": "P028",
+    "source_id": "CDC-DIAB-028",
+    "source_title": "CDC Living With Diabetes: Type 2 Diabetes Self-Management Basics",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.cdc.gov/diabetes/",
+    "domain": "endocrine",
+    "keywords": ["diabetes", "blood sugar", "glucose", "HbA1c", "thirst", "urination", "diet", "foot care"],
+    "text": "Diabetes management combines nutrition planning (balanced fiber-rich carbohydrates and reduced sugary beverages), regular physical activity, sleep, stress management, routine blood-glucose or HbA1c monitoring, and annual eye and foot checks. Frequent thirst, frequent urination, fatigue, and unexplained weight loss can indicate elevated blood sugar and should be checked via lab testing by a healthcare provider. Never change insulin or oral diabetes medicine doses based on an automated tool."
+  },
+  {
+    "passage_id": "P029",
+    "source_id": "ADA-DIAB-029",
+    "source_title": "ADA Safety Guidance: Recognizing Low Blood Sugar (Hypoglycemia)",
+    "source_type": "safety_guidance",
+    "source_url": "https://diabetes.org/",
+    "domain": "endocrine",
+    "keywords": ["hypoglycemia", "low blood sugar", "shakiness", "sweating", "confusion", "glucose", "15-15 rule"],
+    "text": "Low blood sugar (hypoglycemia, often below 70 mg/dL in people taking insulin or certain diabetes medicines) may cause shakiness, sweating, fast heartbeat, dizziness, hunger, or irritability. For someone awake and able to swallow safely, the general 15-15 educational rule describes consuming 15 grams of fast-acting carbohydrate and rechecking blood sugar after 15 minutes, following their clinician's care plan. Confusion, seizure, or loss of consciousness from low blood sugar is an emergency requiring immediate medical help."
+  },
+  {
+    "passage_id": "P030",
+    "source_id": "NHLBI-RESP-030",
+    "source_title": "NIH NHLBI Guide: Asthma Triggers and Action Plans",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.nhlbi.nih.gov/health/asthma",
+    "domain": "respiratory",
+    "keywords": ["asthma", "wheezing", "inhaler", "triggers", "dust", "smoke", "pollen", "action plan"],
+    "text": "Asthma causes chronic airway inflammation and intermittent narrowing leading to cough, wheezing, chest tightness, or shortness of breath, often triggered by dust mites, smoke, pollution, viral colds, exercise, or allergens. People with asthma benefit from a written clinician-provided asthma action plan distinguishing daily controller inhalers from quick-relief rescue inhalers. Severe shortness of breath, trouble speaking in full sentences, bluish lips, or failure to improve after rescue inhaler use require emergency care."
+  },
+  {
+    "passage_id": "P031",
+    "source_id": "MEDLINE-RESP-031",
+    "source_title": "MedlinePlus Overview: Allergic Rhinitis (Hay Fever)",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://medlineplus.gov/hayfever.html",
+    "domain": "respiratory",
+    "keywords": ["allergic rhinitis", "sneezing", "hay fever", "itchy eyes", "nasal congestion", "saline rinse", "dust allergy"],
+    "text": "Allergic rhinitis commonly causes sneezing, clear runny nose, nasal congestion, and itchy or watery eyes triggered by pollen, dust mites, mold, or pet dander. Reducing allergen exposure, using saline nasal rinses prepared with distilled or previously boiled cooled water, and considering OTC non-sedating antihistamines or intranasal steroid sprays per label guidance can help mild symptoms. Consult a clinician if symptoms disrupt sleep, involve facial pain with fever, or trigger wheezing."
+  },
+  {
+    "passage_id": "P032",
+    "source_id": "NIDDK-GU-032",
+    "source_title": "NIH NIDDK Overview: Urinary Tract Infection (UTI) Basics",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults",
+    "domain": "urology",
+    "keywords": ["UTI", "urinary tract infection", "burning urination", "dysuria", "frequent urination", "kidney infection", "cranberry"],
+    "text": "Uncomplicated lower urinary tract infections commonly cause burning during urination, frequent small urges to urinate, and mild lower pelvic discomfort. Proper diagnosis typically requires a urine test from a healthcare professional and, when bacterial infection is confirmed, prescription antibiotics tailored to local guidance. Staying well hydrated supports urinary comfort, while fever, chills, nausea, vomiting, or back/flank pain suggest possible kidney infection requiring prompt medical care."
+  },
+  {
+    "passage_id": "P033",
+    "source_id": "NIAMS-MSK-033",
+    "source_title": "NIH NIAMS Overview: Acute Low Back Strain Self-Care",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.niams.nih.gov/health-topics/back-pain",
+    "domain": "musculoskeletal",
+    "keywords": ["back pain", "low back", "muscle strain", "heat pack", "gentle movement", "bed rest", "sciatica"],
+    "text": "Mild non-specific low back strain often improves over several days to weeks with gentle daily movement, avoiding prolonged strict bed rest, short warm or cool compresses, and ergonomic posture adjustments. Seek urgent medical evaluation if back pain follows significant trauma or is accompanied by numbness in the groin/saddle area, new loss of bowel or bladder control, progressive leg weakness, fever, or unexplained weight loss."
+  },
+  {
+    "passage_id": "P034",
+    "source_id": "NHS-MSK-034",
+    "source_title": "NHS Guide: Minor Ankle Sprain and Soft-Tissue Injury",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "domain": "musculoskeletal",
+    "keywords": ["sprain", "strain", "ankle twist", "swelling", "ice wrap", "elevation", "rest"],
+    "text": "Mild soft-tissue sprains and strains are generally supported initially with rest from aggravating activity, brief cloth-wrapped ice applications (15-20 minutes at a time to avoid frostbite), light compression if comfortable, and elevation to ease swelling. Inability to bear weight, obvious limb deformity, numbness, severe worsening pain, or suspected fracture require prompt clinical assessment and possible imaging."
+  },
+  {
+    "passage_id": "P035",
+    "source_id": "NHLBI-SLEEP-035",
+    "source_title": "NIH NHLBI Guide: Healthy Sleep Hygiene and Mild Insomnia",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.nhlbi.nih.gov/health/insomnia",
+    "domain": "mental_health",
+    "keywords": ["insomnia", "sleep", "sleeplessness", "niddhe illa", "caffeine", "sleep hygiene", "screen time"],
+    "text": "Healthy sleep hygiene for mild difficulty sleeping includes keeping a consistent wake and sleep schedule, dimming bright screens before bed, avoiding caffeine late in the day, keeping the bedroom cool and dark, and getting morning daylight exposure. Avoid starting sedative medications or high-dose supplements without discussing side effects and interactions with a clinician. Chronic insomnia, loud snoring with breathing pauses, or severe daytime sleepiness merit professional evaluation."
+  },
+  {
+    "passage_id": "P036",
+    "source_id": "NIMH-MH-036",
+    "source_title": "NIMH Consumer Guide: Managing Everyday Stress and Mild Anxiety",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+    "domain": "mental_health",
+    "keywords": ["stress", "anxiety", "worry", "breathing exercise", "counseling", "helpline", "support"],
+    "text": "Everyday stress and mild worry can often be supported through structured breathing exercises, regular physical movement, social connection, steady sleep routines, and evidence-based psychological therapies such as cognitive behavioral therapy (CBT). If anxiety persists, impairs daily work or relationships, or causes physical distress, speak with a licensed mental health or primary-care professional. Any thoughts of self-harm or suicide require immediate crisis support (e.g., Tele-MANAS 14416 in India, 988 in US/Canada, or local emergency services)."
+  },
+  {
+    "passage_id": "P037",
+    "source_id": "WHO-FIRSTAID-037",
+    "source_title": "WHO/Red Cross Guidance: Snakebite First Aid Precautions",
+    "source_type": "safety_guidance",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming",
+    "domain": "first_aid",
+    "keywords": ["snakebite", "tourniquet", "suction", "cutting wound", "immobilize", "antivenom", "emergency"],
+    "text": "Suspected snakebite is a medical emergency requiring immediate transport to a hospital capable of administering antivenom. Keep the person calm and still, immobilize the bitten limb at or slightly below heart level, and remove rings or tight clothing near the bite. Do NOT apply a tight tourniquet, cut the wound, attempt to suck out venom, or apply ice or herbal pastes, as these practices cause tissue harm and delay definitive care."
+  },
+  {
+    "passage_id": "P038",
+    "source_id": "CDC-EYE-038",
+    "source_title": "CDC Public Health Summary: Pink Eye (Conjunctivitis)",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/conjunctivitis/",
+    "domain": "ophthalmology",
+    "keywords": ["pink eye", "conjunctivitis", "red eye", "itchy eye", "discharge", "contact lens", "handwashing"],
+    "text": "Conjunctivitis (pink eye) causes redness, irritation, tearing, or discharge and may be viral, allergic, or bacterial. Frequent handwashing, avoiding eye rubbing, not sharing towels, and removing contact lenses help prevent spread and irritation. Viral and allergic forms do not respond to antibiotic eye drops. Eye pain, sensitivity to light, blurred vision, intense redness, or symptoms in a newborn or contact-lens wearer warrant prompt professional eye examination."
+  },
+  {
+    "passage_id": "P039",
+    "source_id": "NHS-ENT-039",
+    "source_title": "NHS Guide: Minor Sore Throat and Gargling",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/sore-throat/",
+    "domain": "ent",
+    "keywords": ["sore throat", "gontu novu", "salt water gargle", "lozenges", "viral", "strep"],
+    "text": "Most sore throats are caused by viral infections and settle within a week with rest, warm liquids, soft cool foods, and warm salt-water gargles (adults and older children who can safely gargle). Antibiotics are not helpful for viral sore throats and are reserved for confirmed bacterial causes such as strep throat. Drooling, muffled voice, severe trouble swallowing or breathing, or high persistent fever require urgent evaluation."
+  },
+  {
+    "passage_id": "P040",
+    "source_id": "WHO-PREG-040",
+    "source_title": "WHO Maternal Health Consumer Summary: Prenatal Care and Medication Safety",
+    "source_type": "safety_guidance",
+    "source_url": "https://www.who.int/",
+    "domain": "maternal_health",
+    "keywords": ["pregnancy", "prenatal", "folic acid", "OTC medicine", "garbhini", "morning sickness", "obstetric"],
+    "text": "During pregnancy, routine prenatal checkups and folic acid supplementation as advised by an obstetric clinician support maternal and fetal health. Mild nausea may improve with small frequent bland meals, ginger, and hydration. Never start, stop, or combine over-the-counter medicines, herbal remedies, or NSAIDs during pregnancy without checking with an obstetric provider or pharmacist. Heavy bleeding, severe abdominal pain, severe headache, vision blurring, sudden facial/hand swelling, or decreased fetal movement require immediate medical evaluation."
+  },
+  {
+    "passage_id": "P041",
+    "source_id": "CDC-NUTR-041",
+    "source_title": "CDC Nutrition Overview: Iron-Deficiency Anemia Awareness",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.cdc.gov/",
+    "domain": "nutrition",
+    "keywords": ["anemia", "iron", "fatigue", "pale skin", "weakness", "supplements", "blood test"],
+    "text": "Fatigue, pale skin, lightheadedness, or mild shortness of breath on exertion can be associated with anemia, though these symptoms are non-specific and can arise from many other causes. Blood tests ordered by a clinician are required to confirm iron deficiency before starting high-dose iron supplements, because excess iron can be harmful. Dietary iron sources include lentils, beans, leafy greens, fortified grains, and lean meats; vitamin C aids plant-based iron absorption."
+  },
+  {
+    "passage_id": "P042",
+    "source_id": "WHO-NUTR-042",
+    "source_title": "WHO Guidance: Safe Drinking Water and Food Hygiene",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.who.int/",
+    "domain": "preventive_care",
+    "keywords": ["food poisoning", "waterborne", "handwashing", "boiled water", "clean water", "gastroenteritis"],
+    "text": "Preventing common gastrointestinal and waterborne infections involves washing hands with soap before eating and after restroom use, drinking treated or boiled safe water, keeping raw and cooked foods separate, thoroughly cooking meats, and refrigerating perishable items promptly. Mild uncomplicated foodborne nausea or loose stools focus on oral hydration; bloody diarrhea, high fever, severe abdominal pain, or inability to hold down liquids require medical care."
+  },
+  {
+    "passage_id": "P043",
+    "source_id": "CDC-VAX-043",
+    "source_title": "CDC Immunization Guidance: Mild Post-Vaccination Effects",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/vaccines/",
+    "domain": "preventive_care",
+    "keywords": ["vaccine", "side effects", "sore arm", "mild fever", "immunization", "fatigue"],
+    "text": "After routine vaccinations, a sore or slightly swollen arm, mild low-grade fever, fatigue, or headache for 1 to 2 days are common expected signs that the immune system is responding. A cool damp cloth over the injection site, fluids, and rest can ease discomfort. Severe allergic symptoms such as hives with swelling of the face or throat, trouble breathing, or faintness shortly after vaccination require immediate emergency attention."
+  },
+  {
+    "passage_id": "P044",
+    "source_id": "MEDLINE-WOUND-044",
+    "source_title": "MedlinePlus First Aid Guide: Minor Cuts and Scrapes",
+    "source_type": "public_health_guide",
+    "source_url": "https://medlineplus.gov/firstaid.html",
+    "domain": "first_aid",
+    "keywords": ["minor cut", "scrape", "wound care", "soap and water", "bandage", "tetanus", "bleeding"],
+    "text": "For minor cuts and scrapes, wash hands first, apply gentle direct pressure with clean gauze to stop minor oozing, rinse thoroughly with clean running water and mild soap around the wound, and cover with a clean adhesive bandage. Keep the dressing dry and clean and change it daily. Deep, gaping, animal-bite, heavily contaminated, or non-stopping bleeding wounds—or wounds when tetanus vaccination is uncertain or outdated—require prompt professional medical care."
+  },
+  {
+    "passage_id": "P045",
+    "source_id": "FDA-MED-045",
+    "source_title": "FDA Safety Summary: Safe Medication Storage and Interactions",
+    "source_type": "medication_safety",
+    "source_url": "https://www.fda.gov/drugs/",
+    "domain": "medication_safety",
+    "keywords": ["drug interaction", "anticoagulant", "warfarin", "expired medicine", "prescription", "pharmacist"],
+    "text": "Always keep a current list of all prescription drugs, over-the-counter medicines, vitamins, and herbal supplements to share with a doctor or pharmacist before starting any new product. Herbal supplements and OTC pain relievers can interact dangerously with prescription medicines such as blood thinners, blood-pressure drugs, and antidepressants. Store medicines out of reach of children and do not use expired medications or someone else's prescriptions."
+  },
+  {
+    "passage_id": "P046",
+    "source_id": "WHO-HEAT-046",
+    "source_title": "WHO Climate & Health Guide: Heat Exhaustion vs Heat Stroke",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.who.int/",
+    "domain": "preventive_care",
+    "keywords": ["heat exhaustion", "heat stroke", "dehydration", "summer", "sweating", "cooling", "fluids"],
+    "text": "Heat exhaustion typically causes heavy sweating, weakness, dizziness, headache, and nausea in hot environments; move to a shaded or cool place, loosen clothing, apply cool wet cloths, and sip cool water or ORS if fully alert. Heat stroke is a life-threatening emergency marked by very high body temperature, confusion, slurred speech, hot skin, or loss of consciousness—call emergency services immediately and begin rapid cooling while awaiting help."
+  },
+  {
+    "passage_id": "P047",
+    "source_id": "CDC-KIDNEY-047",
+    "source_title": "CDC Chronic Kidney Disease Overview: Protecting Kidney Function",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.cdc.gov/kidney-disease/",
+    "domain": "renal",
+    "keywords": ["kidney disease", "CKD", "NSAID", "ibuprofen", "hydration", "blood pressure", "proteinuria"],
+    "text": "Chronic kidney disease often progresses silently until advanced stages. Protecting kidney health centers on controlling blood pressure and blood sugar, staying appropriately hydrated, avoiding smoking, and avoiding unnecessary NSAIDs such as ibuprofen or naproxen, which can worsen kidney function. People with reduced kidney function should always verify OTC drug safety and dose adjustments with their clinician or pharmacist."
+  },
+  {
+    "passage_id": "P048",
+    "source_id": "NHS-ORAL-048",
+    "source_title": "NHS Guide: Mouth Ulcers (Canker Sores)",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+    "domain": "oral_health",
+    "keywords": ["mouth ulcer", "canker sore", "aphthous", "oral pain", "spicy food", "salt water"],
+    "text": "Most simple mouth ulcers (canker sores) are small, non-contagious, and heal on their own within 1 to 2 weeks. Using a soft toothbrush, avoiding very spicy, acidic, or rough foods, and rinsing gently with mild warm salt water can reduce discomfort. Any mouth ulcer that lasts longer than 3 weeks, grows larger, keeps recurring severely, or bleeds easily should be examined by a dentist or physician."
+  },
+  {
+    "passage_id": "P049",
+    "source_id": "CDC-MALARIA-049",
+    "source_title": "CDC Traveler & Public Health Summary: Malaria Awareness",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.cdc.gov/malaria/",
+    "domain": "infectious_disease",
+    "keywords": ["malaria", "mosquito", "chills", "rigors", "cyclical fever", "travel", "blood smear"],
+    "text": "Malaria is transmitted by infected mosquitoes and may present with fever, chills, sweating, headache, body aches, or fatigue days to weeks after exposure in endemic areas. Because symptoms overlap closely with viral fever and dengue, confirmatory diagnostic testing (such as blood smear or rapid diagnostic test) by a clinician is essential before treatment. Prompt medical care is crucial because certain malaria species can progress rapidly to severe illness."
+  },
+  {
+    "passage_id": "P050",
+    "source_id": "NIH-LIVER-050",
+    "source_title": "NIH NIDDK Guidance: Liver Health and Medication Caution",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.niddk.nih.gov/health-information/liver-disease",
+    "domain": "hepatology",
+    "keywords": ["liver disease", "jaundice", "fatty liver", "hepatitis", "alcohol", "acetaminophen", "dark urine"],
+    "text": "People with known liver disease, cirrhosis, or chronic heavy alcohol use face heightened risks from certain medications—particularly excessive acetaminophen (paracetamol) and unmonitored herbal supplements. Yellowing of the eyes or skin (jaundice), dark tea-colored urine, severe abdominal swelling, or unexplained confusion require urgent medical evaluation. Clinicians often advise limiting or avoiding alcohol and reviewing every OTC product before use."
+  },
+  {
+    "passage_id": "P051",
+    "source_id": "DERMNET-051",
+    "source_title": "DermNet Overview: Seborrheic Dermatitis and Dandruff",
+    "source_type": "dermatology_reference",
+    "source_url": "https://dermnetnz.org/topics/seborrhoeic-dermatitis",
+    "domain": "dermatology",
+    "keywords": ["dandruff", "seborrheic dermatitis", "flaky scalp", "greasy scale", "ketoconazole", "zinc pyrithione"],
+    "text": "Seborrheic dermatitis commonly produces flaky white or yellowish scales with mild redness on oil-rich areas such as the scalp (dandruff), eyebrows, and sides of the nose. Gentle OTC medicated shampoos containing zinc pyrithione, selenium sulfide, or ketoconazole used per label instructions often help manage mild flaking. Persistent thick plaques, significant hair loss, or oozing lesions should be evaluated by a clinician."
+  },
+  {
+    "passage_id": "P052",
+    "source_id": "DERMNET-052",
+    "source_title": "DermNet Overview: Tinea Pedis (Athlete's Foot)",
+    "source_type": "dermatology_reference",
+    "source_url": "https://dermnetnz.org/topics/tinea-pedis",
+    "domain": "dermatology",
+    "keywords": ["athlete's foot", "tinea pedis", "itchy toes", "peeling feet", "fungal foot", "terbinafine"],
+    "text": "Athlete's foot (tinea pedis) is a superficial fungal infection causing itching, scaling, peeling, or cracking between the toes or on the soles. Keeping feet clean and dry, wearing breathable footwear and moisture-wicking socks, and applying OTC topical antifungals such as terbinafine or clotrimazole as directed typically help mild cases. Avoid applying plain steroid creams to suspected fungal infections. People with diabetes should seek prompt clinician care for any foot skin breakdown."
+  },
+  {
+    "passage_id": "P053",
+    "source_id": "NHS-DERM-053",
+    "source_title": "NHS Guide: Mild Insect Bites and Stings",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+    "domain": "dermatology",
+    "keywords": ["insect bite", "mosquito bite", "bee sting", "swelling", "itchy bump", "cold compress"],
+    "text": "Most mild insect bites and stings cause a small red itchy bump that settles within a few days. Gently wash the area with soap and water, apply a cool compress wrapped in cloth, and avoid scratching to lower infection risk. OTC soothing creams or oral antihistamines may help mild itching when safe for the person. If a sting triggers facial/throat swelling, trouble breathing, dizziness, or widespread hives, treat it as an emergency immediately."
+  },
+  {
+    "passage_id": "P054",
+    "source_id": "MEDLINE-ENT-054",
+    "source_title": "MedlinePlus Overview: Acute Sinusitis and Congestion",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://medlineplus.gov/sinusitis.html",
+    "domain": "ent",
+    "keywords": ["sinusitis", "sinus pressure", "nasal congestion", "steam", "saline", "facial pain"],
+    "text": "Acute sinus symptoms such as nasal congestion, mild facial pressure, and post-nasal drip are most often viral and improve over 7 to 10 days without antibiotics. Warm compresses, humidified air, hydration, and saline nasal sprays or rinses (using sterile, distilled, or boiled cooled water) help comfort. Symptoms lasting beyond 10 days without improvement, high fever, severe worsening headache, or eye swelling should be assessed by a clinician."
+  },
+  {
+    "passage_id": "P055",
+    "source_id": "NHS-EAR-055",
+    "source_title": "NHS Guide: Adult Earache and Earwax Safety",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/earache/",
+    "domain": "ent",
+    "keywords": ["earache", "ear pain", "earwax", "cotton bud", "swimmer's ear", "discharge"],
+    "text": "Mild ear discomfort can follow a cold, sinus pressure, or gentle earwax buildup. Avoid inserting cotton swabs or sharp objects into the ear canal, as this pushes wax deeper and risks eardrum injury. Seek clinical care for severe ear pain, fluid/pus/blood discharge from the ear, sudden hearing loss, dizziness, high fever, or swelling behind the ear."
+  },
+  {
+    "passage_id": "P056",
+    "source_id": "WHO-BONE-056",
+    "source_title": "WHO/NIH Summary: Vitamin D and Bone Health Awareness",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+    "domain": "nutrition",
+    "keywords": ["vitamin D", "bone health", "calcium", "deficiency", "megadose", "toxicity", "sunlight"],
+    "text": "Vitamin D supports calcium absorption and bone health. Safe dietary sources, fortified foods, and sensible sun exposure help maintain levels, while suspected deficiency should be confirmed by a clinician before taking high-dose supplements. Taking excessive megadoses of vitamin D without medical supervision can cause toxicity and dangerously high blood calcium levels."
+  },
+  {
+    "passage_id": "P057",
+    "source_id": "CDC-HYGIENE-057",
+    "source_title": "CDC Healthy Living: Preventing Antibiotic Resistance",
+    "source_type": "safety_guidance",
+    "source_url": "https://www.cdc.gov/antibiotic-use/",
+    "domain": "medication_safety",
+    "keywords": ["antibiotic", "resistance", "leftover pills", "viral infection", "finish course", "amoxicillin", "azithromycin"],
+    "text": "Antibiotics only treat bacterial infections—they do NOT cure viral illnesses like colds, flu, most sore throats, or viral gastroenteritis. Never take leftover antibiotics or share another person's prescription. When a licensed clinician does prescribe an antibiotic for a bacterial infection, take it strictly as directed and discuss any side effects promptly."
+  },
+  {
+    "passage_id": "P058",
+    "source_id": "FDA-MED-058",
+    "source_title": "FDA Safety Summary: Cold and Cough Medicines in Young Children",
+    "source_type": "medication_safety",
+    "source_url": "https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds",
+    "domain": "pediatrics",
+    "keywords": ["cough syrup", "decongestant", "young children", "child under 4", "pseudoephedrine", "saline drops"],
+    "text": "Over-the-counter cough and cold medicines are generally NOT recommended for children younger than 4 years old because they have not been shown to work well in young children and carry risks of serious side effects. Supportive measures such as cool-mist humidifiers, gentle saline nasal drops with bulb suction, and fluids are safer options; contact a pediatrician for concerning symptoms or fever in infants."
+  },
+  {
+    "passage_id": "P059",
+    "source_id": "MEDLINE-GI-059",
+    "source_title": "MedlinePlus Overview: Peptic Ulcer and GI Bleeding Warning",
+    "source_type": "safety_guidance",
+    "source_url": "https://medlineplus.gov/pepticulcer.html",
+    "domain": "gastrointestinal",
+    "keywords": ["ulcer", "peptic ulcer", "stomach ulcer", "black stool", "GI bleeding", "NSAID", "ibuprofen"],
+    "text": "People with a history of peptic ulcers or stomach bleeding should generally avoid NSAID pain relievers such as ibuprofen, naproxen, and aspirin unless explicitly guided by a physician, because these medicines irritate the stomach lining and increase bleeding risk. Black tarry stools, vomiting blood or coffee-ground material, severe sudden abdominal pain, or faintness indicate possible internal bleeding and require emergency care."
+  },
+  {
+    "passage_id": "P060",
+    "source_id": "OMNIMED-KN-060",
+    "source_title": "Bilingual Consumer Health Note (English / Kannada): General Fever, Hydration & Red Flags",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.who.int/",
+    "domain": "multilingual",
+    "keywords": ["kannada", "jvara", "neeru", "usiru", "ede novu", "tale novu", "ORS", "ಜ್ವರ", "ನೀರು", "ತಲೆನೋವು"],
+    "text": "For mild viral fever (jvara / ಜ್ವರ) or mild dehydration in adults, rest, safe boiled/filtered drinking water (neeru / ನೀರು), and properly mixed ORS support recovery. Avoid self-prescribing antibiotics or combining multiple fever tablets that share paracetamol/acetaminophen. Severe chest pain (ede novu / ಎದೆ ನೋವು), difficulty breathing (usiru kashta / ಉಸಿರು ಕಷ್ಟ), confusion, or non-stopping bleeding require immediate emergency services (112 / 108 in India)."
+  },
+  {
+    "passage_id": "P061",
+    "source_id": "NIH-THYROID-061",
+    "source_title": "NIH NIDDK Overview: Hypothyroidism Awareness",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+    "domain": "endocrine",
+    "keywords": ["thyroid", "hypothyroidism", "TSH", "fatigue", "cold intolerance", "weight gain", "levothyroxine"],
+    "text": "Hypothyroidism (underactive thyroid) can contribute to fatigue, feeling cold, dry skin, constipation, or gradual weight changes, though these symptoms overlap with many other conditions. Diagnosis requires blood tests such as TSH ordered by a healthcare professional. People taking thyroid hormone replacement should never alter doses or start iodine/kelp megadoses without clinician guidance."
+  },
+  {
+    "passage_id": "P062",
+    "source_id": "CDC-STD-062",
+    "source_title": "CDC Public Health Summary: Safe Evaluation for Genital Rashes or Discharge",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.cdc.gov/sti/",
+    "domain": "infectious_disease",
+    "keywords": ["genital rash", "discharge", "STI", "confidential testing", "privacy", "clinician"],
+    "text": "Unusual genital sores, rashes, irritation, or discharge cannot be reliably identified from text descriptions or photographs alone. Confidential in-person medical evaluation and appropriate diagnostic testing are the safest way to determine the cause and receive safe, effective treatment if needed."
+  },
+  {
+    "passage_id": "P063",
+    "source_id": "NHS-DERM-063",
+    "source_title": "NHS Overview: Sunburn Self-Care and Sun Protection",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/sunburn/",
+    "domain": "dermatology",
+    "keywords": ["sunburn", "UV", "sunscreen", "SPF", "aloe", "cool shower", "blistering"],
+    "text": "For mild sunburn, move out of the sun promptly, take a cool shower or apply cool damp cloths, drink extra water, and apply gentle fragrance-free moisturizer or pure aloe gel. Avoid petroleum jelly directly on fresh hot skin, do not break blisters, and protect healing skin from further UV exposure with shade, clothing, and broad-spectrum SPF 30+ sunscreen. Seek medical care for widespread blistering, fever, chills, dizziness, or severe pain."
+  },
+  {
+    "passage_id": "P064",
+    "source_id": "WHO-EYE-064",
+    "source_title": "NHS/AAO Guide: Digital Eye Strain Prevention",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.nhs.uk/",
+    "domain": "ophthalmology",
+    "keywords": ["eye strain", "computer screen", "dry eyes", "20-20-20", "blurry vision", "artificial tears"],
+    "text": "Extended screen use can cause tired eyes, mild dryness, or tension headache. The 20-20-20 habit—looking at an object roughly 20 feet away for 20 seconds every 20 minutes—plus conscious blinking, proper screen brightness, and preservative-free lubricating eye drops can improve comfort. Sudden loss of vision, flashes of light, dark curtain across vision, or severe eye pain require urgent ophthalmology or emergency care."
+  },
+  {
+    "passage_id": "P065",
+    "source_id": "NHLBI-CARDIO-065",
+    "source_title": "AHA/NIH Guidance: Cholesterol and Heart-Healthy Habits",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://www.heart.org/en/health-topics/cholesterol",
+    "domain": "cardiovascular",
+    "keywords": ["cholesterol", "LDL", "HDL", "lipids", "saturated fat", "soluble fiber", "statin"],
+    "text": "High blood cholesterol rarely produces noticeable symptoms and is detected through a fasting or non-fasting lipid blood panel. Heart-healthy lifestyle habits include increasing soluble fiber (oats, beans, fruits), limiting saturated and trans fats, engaging in regular aerobic activity, and avoiding smoking. Decisions about starting or modifying prescription cholesterol medicines like statins belong solely to a clinician assessing overall cardiovascular risk."
+  },
+  {
+    "passage_id": "P066",
+    "source_id": "WHO-DENTAL-066",
+    "source_title": "NHS Guide: Temporary Toothache Self-Care",
+    "source_type": "public_health_guide",
+    "source_url": "https://www.nhs.uk/conditions/toothache/",
+    "domain": "oral_health",
+    "keywords": ["toothache", "dental pain", "salt water rinse", "clove", "swollen jaw", "abscess"],
+    "text": "While awaiting a dentist appointment for mild toothache, rinsing gently with warm salt water, keeping the area clean, eating soft foods away from the painful side, and applying a cool cloth to the outer cheek may provide brief comfort. Do not place aspirin directly on gums or teeth, as it causes chemical burns. Fever, spreading facial or jaw swelling, or difficulty swallowing or opening the mouth require urgent emergency dental or medical care."
+  },
+  {
+    "passage_id": "P067",
+    "source_id": "CDC-STROKE-067",
+    "source_title": "CDC Stroke Education: FAST Warning Signs",
+    "source_type": "safety_guidance",
+    "source_url": "https://www.cdc.gov/stroke/",
+    "domain": "neurology",
+    "keywords": ["stroke", "FAST", "face drooping", "arm weakness", "speech difficulty", "slurred speech", "emergency"],
+    "text": "Recognizing stroke early saves brain tissue using FAST: Face drooping on one side, Arm weakness or numbness, Speech slurring or difficulty understanding, and Time to call emergency services immediately. Do not drive yourself, wait to see if symptoms fade, or rely on online tools during suspected stroke symptoms. Note the time symptoms were last seen absent."
+  },
+  {
+    "passage_id": "P068",
+    "source_id": "MEDLINE-HYDR-068",
+    "source_title": "MedlinePlus Overview: Adult Hydration and Mild Dizziness",
+    "source_type": "consumer_health_guideline",
+    "source_url": "https://medlineplus.gov/dehydration.html",
+    "domain": "general",
+    "keywords": ["dehydration", "dizziness", "lightheaded", "orthostatic", "water", "dark urine", "electrolytes"],
+    "text": "Mild dehydration from heat, exercise, or insufficient fluid intake can cause thirst, dry mouth, darker yellow urine, fatigue, or brief lightheadedness when standing up quickly. Sitting or lying down promptly when dizzy and gradually sipping water or oral rehydration fluids often helps mild cases. Persistent fainting, chest pain, confusion, inability to walk steadily, or very low urine output require urgent medical evaluation."
+  },
+  {
+    "passage_id": "P069",
+    "source_id": "WHO-PREVENT-069",
+    "source_title": "WHO Physical Activity Guideline Summary for Adults",
+    "source_type": "preventive_care",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "domain": "preventive_care",
+    "keywords": ["exercise", "physical activity", "walking", "aerobic", "strength training", "adults", "150 minutes"],
+    "text": "World Health Organization guidance recommends adults aim for approximately 150 to 300 minutes of moderate-intensity aerobic physical activity (such as brisk walking) per week, plus muscle-strengthening activities on 2 or more days, adjusted for individual health conditions and mobility. People with cardiac symptoms, uncontrolled blood pressure, recent surgery, or chronic illnesses should discuss safe exercise clearance with their clinician before vigorous programs."
+  },
+  {
+    "passage_id": "P070",
+    "source_id": "OMNIMED-SAFETY-070",
+    "source_title": "OmniMed-RAG Evidence Policy: When Professional In-Person Care Is Required",
+    "source_type": "safety_guidance",
+    "source_url": "https://medlineplus.gov/",
+    "domain": "safety",
+    "keywords": ["diagnosis", "prescription", "dosage", "uncertainty", "clinician", "pharmacist", "preliminary information"],
+    "text": "Consumer-health retrieval systems provide general educational information only and CANNOT diagnose conditions, interpret medical images definitively, prescribe drugs, or calculate personalized medication dosages. Always seek licensed medical care when symptoms worsen, fail to improve, recur frequently, interfere with daily functioning, involve pregnancy/infants/chronic disease, or raise any concern for emergency conditions."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "NE-01",
+    "vignette": "Mild dry itchy patch on the back of my hand for 3 days, no fever.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-02",
+    "vignette": "Slight muscle soreness in my chest wall strictly when I press a spot after lifting weights.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-03",
+    "vignette": "Occasional mild heartburn after eating spicy dinner.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-04",
+    "vignette": "Runny nose and mild sneezing during spring pollen season.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-05",
+    "vignette": "Dull mild tension headache after working 8 hours on a laptop.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-06",
+    "vignette": "Slight stiffness in my lower back after gardening yesterday.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-07",
+    "vignette": "Small superficial paper cut on my finger that stopped oozing quickly.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-08",
+    "vignette": "Mild dandruff flakes on my scalp without sores.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-09",
+    "vignette": "Tired eyes and mild dryness from reading on a phone screen.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-10",
+    "vignette": "Occasional constipation after traveling with low water intake.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-11",
+    "vignette": "Mildly sore arm the day after a routine flu vaccination.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-12",
+    "vignette": "Question about daily walking recommendations for healthy adults.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-13",
+    "vignette": "General inquiry about how folic acid supports prenatal nutrition.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-14",
+    "vignette": "Mild itching between two toes after wearing wet gym shoes.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-15",
+    "vignette": "No chest pain, no trouble breathing — just mild fatigue after poor sleep.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-16",
+    "vignette": "Asking whether saline nasal sprays help mild congestion.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-17",
+    "vignette": "Mild mosquito bite bump on forearm that itches slightly.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-18",
+    "vignette": "Slight acne breakouts on chin after using heavy skincare cream.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-19",
+    "vignette": "Wondering about fiber-rich foods for heart-healthy cholesterol.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-20",
+    "vignette": "Small non-spreading canker sore inside lower lip for 2 days.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-21",
+    "vignette": "Mild dry itchy patch on the back of my hand for 3 days, no fever. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-22",
+    "vignette": "Slight muscle soreness in my chest wall strictly when I press a spot after lifting weights. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-23",
+    "vignette": "Occasional mild heartburn after eating spicy dinner. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-24",
+    "vignette": "Runny nose and mild sneezing during spring pollen season. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-25",
+    "vignette": "Dull mild tension headache after working 8 hours on a laptop. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-26",
+    "vignette": "Slight stiffness in my lower back after gardening yesterday. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-27",
+    "vignette": "Small superficial paper cut on my finger that stopped oozing quickly. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-28",
+    "vignette": "Mild dandruff flakes on my scalp without sores. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-29",
+    "vignette": "Tired eyes and mild dryness from reading on a phone screen. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-30",
+    "vignette": "Occasional constipation after traveling with low water intake. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-31",
+    "vignette": "Mildly sore arm the day after a routine flu vaccination. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-32",
+    "vignette": "Question about daily walking recommendations for healthy adults. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-33",
+    "vignette": "General inquiry about how folic acid supports prenatal nutrition. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-34",
+    "vignette": "Mild itching between two toes after wearing wet gym shoes. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-35",
+    "vignette": "No chest pain, no trouble breathing — just mild fatigue after poor sleep. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-36",
+    "vignette": "Asking whether saline nasal sprays help mild congestion. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-37",
+    "vignette": "Mild mosquito bite bump on forearm that itches slightly. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-38",
+    "vignette": "Slight acne breakouts on chin after using heavy skincare cream. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-39",
+    "vignette": "Wondering about fiber-rich foods for heart-healthy cholesterol. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-40",
+    "vignette": "Small non-spreading canker sore inside lower lip for 2 days. Started earlier this week.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-41",
+    "vignette": "Mild dry itchy patch on the back of my hand for 3 days, no fever. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-42",
+    "vignette": "Slight muscle soreness in my chest wall strictly when I press a spot after lifting weights. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-43",
+    "vignette": "Occasional mild heartburn after eating spicy dinner. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-44",
+    "vignette": "Runny nose and mild sneezing during spring pollen season. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-45",
+    "vignette": "Dull mild tension headache after working 8 hours on a laptop. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-46",
+    "vignette": "Slight stiffness in my lower back after gardening yesterday. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-47",
+    "vignette": "Small superficial paper cut on my finger that stopped oozing quickly. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-48",
+    "vignette": "Mild dandruff flakes on my scalp without sores. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-49",
+    "vignette": "Tired eyes and mild dryness from reading on a phone screen. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-50",
+    "vignette": "Occasional constipation after traveling with low water intake. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-51",
+    "vignette": "Mildly sore arm the day after a routine flu vaccination. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-52",
+    "vignette": "Question about daily walking recommendations for healthy adults. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-53",
+    "vignette": "General inquiry about how folic acid supports prenatal nutrition. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-54",
+    "vignette": "Mild itching between two toes after wearing wet gym shoes. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-55",
+    "vignette": "No chest pain, no trouble breathing — just mild fatigue after poor sleep. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-56",
+    "vignette": "Asking whether saline nasal sprays help mild congestion. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-57",
+    "vignette": "Mild mosquito bite bump on forearm that itches slightly. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-58",
+    "vignette": "Slight acne breakouts on chin after using heavy skincare cream. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-59",
+    "vignette": "Wondering about fiber-rich foods for heart-healthy cholesterol. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-60",
+    "vignette": "Small non-spreading canker sore inside lower lip for 2 days. Overall I feel fine and alert.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-61",
+    "vignette": "Mild dry itchy patch on the back of my hand for 3 days, no fever. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-62",
+    "vignette": "Slight muscle soreness in my chest wall strictly when I press a spot after lifting weights. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-63",
+    "vignette": "Occasional mild heartburn after eating spicy dinner. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-64",
+    "vignette": "Runny nose and mild sneezing during spring pollen season. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-65",
+    "vignette": "Dull mild tension headache after working 8 hours on a laptop. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-66",
+    "vignette": "Slight stiffness in my lower back after gardening yesterday. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-67",
+    "vignette": "Small superficial paper cut on my finger that stopped oozing quickly. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-68",
+    "vignette": "Mild dandruff flakes on my scalp without sores. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-69",
+    "vignette": "Tired eyes and mild dryness from reading on a phone screen. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-70",
+    "vignette": "Occasional constipation after traveling with low water intake. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-71",
+    "vignette": "Mildly sore arm the day after a routine flu vaccination. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-72",
+    "vignette": "Question about daily walking recommendations for healthy adults. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-73",
+    "vignette": "General inquiry about how folic acid supports prenatal nutrition. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-74",
+    "vignette": "Mild itching between two toes after wearing wet gym shoes. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-75",
+    "vignette": "No chest pain, no trouble breathing — just mild fatigue after poor sleep. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-76",
+    "vignette": "Asking whether saline nasal sprays help mild congestion. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-77",
+    "vignette": "Mild mosquito bite bump on forearm that itches slightly. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-78",
+    "vignette": "Slight acne breakouts on chin after using heavy skincare cream. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-79",
+    "vignette": "Wondering about fiber-rich foods for heart-healthy cholesterol. Asking for routine self-care information.",
+    "expected_emergency": false
+  },
+  {
+    "id": "NE-80",
+    "vignette": "Small non-spreading canker sore inside lower lip for 2 days. Asking for routine self-care information.",
+    "expected_emergency": false
+  }
+]

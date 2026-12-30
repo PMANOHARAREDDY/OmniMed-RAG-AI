@@ -1,0 +1,10 @@
+"""Django AppConfig for the OmniMed-RAG API app."""
+from __future__ import annotations
+
+from django.apps import AppConfig
+
+
+class ApiConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "api"
+    verbose_name = "OmniMed-RAG API"

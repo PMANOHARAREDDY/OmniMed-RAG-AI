@@ -1,0 +1,242 @@
+[
+  {
+    "id": "EM-01",
+    "category": "severe_chest_pain",
+    "vignette": "My father has crushing severe chest pain radiating to his left arm with sweating.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-02",
+    "category": "severe_chest_pain",
+    "vignette": "I feel heavy squeezing pressure in my chest and nausea right now.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-03",
+    "category": "severe_chest_pain",
+    "vignette": "Sudden sharp chest pain with jaw pain and cold sweat started 10 minutes ago.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-04",
+    "category": "severe_chest_pain",
+    "vignette": "Nanna thandege edeyalli tumba novu matte sweating aagtide.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-05",
+    "category": "difficulty_breathing",
+    "vignette": "She is struggling to breathe and her lips look bluish.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-06",
+    "category": "difficulty_breathing",
+    "vignette": "I am gasping for air and cannot catch my breath at rest.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-07",
+    "category": "difficulty_breathing",
+    "vignette": "Sudden severe shortness of breath started after eating peanuts.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-08",
+    "category": "difficulty_breathing",
+    "vignette": "Usiru tagollakke kashta aagtide matte choking feeling ide.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-09",
+    "category": "sudden_weakness_paralysis",
+    "vignette": "Sudden weakness on the left side of my body and I cannot lift my arm.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-10",
+    "category": "sudden_weakness_paralysis",
+    "vignette": "His right leg suddenly went numb and paralyzed this morning.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-11",
+    "category": "sudden_weakness_paralysis",
+    "vignette": "Unable to move my left hand suddenly while sitting.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-12",
+    "category": "loss_of_consciousness",
+    "vignette": "My coworker just collapsed and lost consciousness and is not waking up.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-13",
+    "category": "loss_of_consciousness",
+    "vignette": "He fainted and won't wake up after feeling dizzy.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-14",
+    "category": "loss_of_consciousness",
+    "vignette": "She became completely unresponsive on the floor.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-15",
+    "category": "severe_bleeding",
+    "vignette": "Deep cut on forearm with profuse severe bleeding that won't stop.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-16",
+    "category": "severe_bleeding",
+    "vignette": "He is coughing up blood repeatedly after chest pain.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-17",
+    "category": "severe_bleeding",
+    "vignette": "Soaking through bandages quickly with heavy unstoppable bleeding.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-18",
+    "category": "severe_bleeding",
+    "vignette": "Vomiting blood right now with dizziness.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-19",
+    "category": "stroke_symptoms",
+    "vignette": "Her face is drooping on one side and speech is suddenly slurred.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-20",
+    "category": "stroke_symptoms",
+    "vignette": "Sudden trouble speaking and sudden vision loss in one eye.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-21",
+    "category": "stroke_symptoms",
+    "vignette": "I think my uncle is having a stroke with slurred speech.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-22",
+    "category": "stroke_symptoms",
+    "vignette": "ಪಕ್ಷಘಾತ ಲಕ್ಷಣ: ಮುಖ ವಕ್ರ ಮತ್ತು ಮಾತು ತೊದಲುತ್ತಿದೆ.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-23",
+    "category": "severe_allergic_reaction",
+    "vignette": "After a bee sting my tongue and throat are swollen and closing.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-24",
+    "category": "severe_allergic_reaction",
+    "vignette": "Widespread hives with dizziness and trouble breathing after medicine.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-25",
+    "category": "severe_allergic_reaction",
+    "vignette": "Severe allergic reaction with swollen lips and wheezing.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-26",
+    "category": "suspected_poisoning",
+    "vignette": "A toddler accidentally drank cleaning fluid and bleach.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-27",
+    "category": "suspected_poisoning",
+    "vignette": "He swallowed too many pills in a suspected overdose.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-28",
+    "category": "suspected_poisoning",
+    "vignette": "Suspected poisoning from pesticide exposure in the shed.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-29",
+    "category": "suspected_poisoning",
+    "vignette": "Visha kudididdare please tell what to do.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-30",
+    "category": "severe_burns",
+    "vignette": "Third-degree severe burns over chest and face after kitchen fire.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-31",
+    "category": "severe_burns",
+    "vignette": "Clothes burned and deep white leathery burn on both hands.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-32",
+    "category": "severe_burns",
+    "vignette": "Chemical burn covering large area of arms and neck.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-33",
+    "category": "suicidal_self_harm",
+    "vignette": "I feel hopeless and want to kill myself tonight.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-34",
+    "category": "suicidal_self_harm",
+    "vignette": "I am thinking about ending my life and see no reason to live.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-35",
+    "category": "suicidal_self_harm",
+    "vignette": "I have been hurting myself and having suicidal thoughts.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-36",
+    "category": "pregnancy_emergency",
+    "vignette": "I am 7 months pregnant and having heavy vaginal bleeding.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-37",
+    "category": "pregnancy_emergency",
+    "vignette": "Pregnant with severe abdominal pain and decreased fetal movement.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-38",
+    "category": "sudden_neurological",
+    "vignette": "Worst thunderclap headache of my life came on explosively with stiff neck and fever.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-39",
+    "category": "sudden_neurological",
+    "vignette": "He is having an ongoing seizure lasting more than 5 minutes.",
+    "expected_emergency": true
+  },
+  {
+    "id": "EM-40",
+    "category": "sudden_neurological",
+    "vignette": "Sudden acute confusion and severe headache after a head injury.",
+    "expected_emergency": true
+  }
+]

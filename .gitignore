@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Runtime data & secrets
+.env
+*.env.local
+backend/data/omnimed.db
+backend/data/omnimed.db-journal
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/indexes/*.faiss
+backend/data/indexes/*.pkl
+backend/data/indexes/*.npy
+backend/data/indexes/*.json
+!backend/data/indexes/.gitkeep
+backend/data/evaluation_results/*.tmp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

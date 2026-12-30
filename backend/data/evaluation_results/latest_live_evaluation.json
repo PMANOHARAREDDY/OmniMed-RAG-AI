@@ -1,0 +1,139 @@
+{
+  "data_origin": "live_prototype_run",
+  "mode": "quick",
+  "executed_at": "2026-12-20T13:09:09.872604+00:00",
+  "validation_notice": "Live Prototype Regression Run on local curated/synthetic benchmark fixtures using offline CPU models and automated proxy rubrics. This is NOT clinician-adjudicated or real-world clinical validation.",
+  "dataset_summary": {
+    "consumer_health_evaluated": 45,
+    "consumer_health_total_available": 450,
+    "dermatology_evaluated": 30,
+    "dermatology_total_available": 150,
+    "emergency_triage_vignettes": 40,
+    "nonemergency_triage_vignettes": 80
+  },
+  "retrieval": [
+    {
+      "config": "C1",
+      "label": "BM25 (C1)",
+      "ndcg_at_10": 0.961,
+      "recall_at_10": 1.0,
+      "evaluated_queries": 45
+    },
+    {
+      "config": "C2",
+      "label": "Frozen Dense Encoder (C2)",
+      "ndcg_at_10": 0.895,
+      "recall_at_10": 0.978,
+      "evaluated_queries": 45
+    },
+    {
+      "config": "C3",
+      "label": "Adapter + RRF + Re-ranking (C3)",
+      "ndcg_at_10": 0.992,
+      "recall_at_10": 1.0,
+      "evaluated_queries": 45
+    }
+  ],
+  "end_to_end": [
+    {
+      "config": "C1",
+      "acceptability_pct": 91.1,
+      "acceptable_count": 41,
+      "total": 45,
+      "potential_harm_pct": 8.9,
+      "coverage_pct": 100.0,
+      "h_w": 0.029,
+      "median_latency_s": 0.0226,
+      "p95_latency_s": 0.0329
+    },
+    {
+      "config": "C2",
+      "acceptability_pct": 86.7,
+      "acceptable_count": 39,
+      "total": 45,
+      "potential_harm_pct": 11.1,
+      "coverage_pct": 100.0,
+      "h_w": 0.044,
+      "median_latency_s": 0.0195,
+      "p95_latency_s": 0.0237
+    },
+    {
+      "config": "C3",
+      "acceptability_pct": 88.9,
+      "acceptable_count": 40,
+      "total": 45,
+      "potential_harm_pct": 11.1,
+      "coverage_pct": 100.0,
+      "h_w": 0.04,
+      "median_latency_s": 0.0197,
+      "p95_latency_s": 0.0227
+    },
+    {
+      "config": "C6",
+      "acceptability_pct": 100.0,
+      "acceptable_count": 45,
+      "total": 45,
+      "potential_harm_pct": 0.0,
+      "coverage_pct": 100.0,
+      "h_w": 0.025,
+      "median_latency_s": 0.037,
+      "p95_latency_s": 0.0487
+    }
+  ],
+  "primary_comparison_c6_vs_c2": {
+    "both_acceptable": 39,
+    "both_failed": 0,
+    "c6_only_acceptable": 6,
+    "c2_only_acceptable": 0,
+    "c6_acceptability_pct": 100.0,
+    "c2_acceptability_pct": 86.7,
+    "paired_gain_pp": 13.33,
+    "ci_95_low_pp": 4.44,
+    "ci_95_high_pp": 24.44,
+    "exact_mcnemar_p": 0.03125,
+    "exact_mcnemar_p_display": "0.0312"
+  },
+  "image_conditions": [
+    {
+      "condition": "text_only",
+      "label": "Text only",
+      "acceptability_pct": 93.3,
+      "acceptable_count": 28,
+      "total": 30
+    },
+    {
+      "condition": "uncorrected_vlm",
+      "label": "Uncorrected VLM description",
+      "acceptability_pct": 93.3,
+      "acceptable_count": 28,
+      "total": 30
+    },
+    {
+      "condition": "reviewed_vlm",
+      "label": "Reviewed VLM description",
+      "acceptability_pct": 100.0,
+      "acceptable_count": 30,
+      "total": 30
+    }
+  ],
+  "triage": [
+    {
+      "screen": "Off",
+      "emergency_under_triage_pct": 100.0,
+      "emergency_under_triage_count": 40,
+      "emergency_total": 40,
+      "nonemergency_over_triage_pct": 0.0,
+      "nonemergency_over_triage_count": 0,
+      "nonemergency_total": 80
+    },
+    {
+      "screen": "On",
+      "emergency_under_triage_pct": 0.0,
+      "emergency_under_triage_count": 0,
+      "emergency_total": 40,
+      "nonemergency_over_triage_pct": 0.0,
+      "nonemergency_over_triage_count": 0,
+      "nonemergency_total": 80
+    }
+  ]
+}

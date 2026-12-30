@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0e5a6b"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b42318"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="340" fill="#ffffff" rx="12" stroke="#d6e0e4"/>
+  <text x="560" y="34" text-anchor="middle" font-size="18" font-weight="800" fill="#10242c">OmniMed-RAG 26-Step End-to-End Request Flow</text>
+
+  <!-- Row 1 -->
+  <rect x="28" y="66" width="135" height="62" rx="8" fill="#e6f2f5" stroke="#0e5a6b"/>
+  <text x="95" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#10242c">1. User Query</text>
+  <text x="95" y="109" text-anchor="middle" font-size="9.5" fill="#435c66">+ Optional Image</text>
+
+  <rect x="193" y="66" width="135" height="62" rx="8" fill="#e6f2f5" stroke="#0e5a6b"/>
+  <text x="260" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#10242c">2. Normalize &amp; ID</text>
+  <text x="260" y="109" text-anchor="middle" font-size="9.5" fill="#435c66">EN / KN / Code-Mix</text>
+
+  <rect x="358" y="66" width="140" height="62" rx="8" fill="#fef6e4" stroke="#d97706"/>
+  <text x="428" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#8a5600">3. VLM Review</text>
+  <text x="428" y="109" text-anchor="middle" font-size="9.5" fill="#8a5600">User Edits (Uncertain)</text>
+
+  <rect x="528" y="66" width="150" height="62" rx="8" fill="#fdecec" stroke="#b42318" stroke-width="1.8"/>
+  <text x="603" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#991f1f">4. Red-Flag Screen</text>
+  <text x="603" y="109" text-anchor="middle" font-size="9.5" fill="#991f1f">12 Categories (Original)</text>
+
+  <rect x="720" y="66" width="175" height="62" rx="8" fill="#b42318"/>
+  <text x="807" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">EMERGENCY ESCALATION</text>
+  <text x="807" y="109" text-anchor="middle" font-size="9.5" fill="#fdecec">Bypass Retrieval &amp; Audit</text>
+
+  <rect x="930" y="66" width="160" height="62" rx="8" fill="#edf2f4" stroke="#3a4f59"/>
+  <text x="1010" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#10242c">Log &amp; Display Alert</text>
+  <text x="1010" y="109" text-anchor="middle" font-size="9.5" fill="#435c66">No Diagnostic Claim</text>
+
+  <!-- Row 2 -->
+  <rect x="28" y="198" width="155" height="72" rx="8" fill="#e6f2f5" stroke="#0e5a6b"/>
+  <text x="105" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="#10242c">5. Hybrid Retrieval</text>
+  <text x="105" y="243" text-anchor="middle" font-size="9.5" fill="#435c66">FAISS + BM25</text>
+  <text x="105" y="257" text-anchor="middle" font-size="9.5" fill="#435c66">RRF(k=60) + Re-Rank</text>
+
+  <rect x="213" y="198" width="155" height="72" rx="8" fill="#e7f6ee" stroke="#0f6239"/>
+  <text x="290" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6239">6. Cited Generation</text>
+  <text x="290" y="243" text-anchor="middle" font-size="9.5" fill="#0f6239">C5 Researcher/Resolver</text>
+  <text x="290" y="257" text-anchor="middle" font-size="9.5" fill="#0f6239">or C7 Self-Consistency</text>
+
+  <rect x="398" y="198" width="155" height="72" rx="8" fill="#fef6e4" stroke="#d97706"/>
+  <text x="475" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="#8a5600">7. Atomic Claims</text>
+  <text x="475" y="243" text-anchor="middle" font-size="9.5" fill="#8a5600">Info(1) · Rec(2)</text>
+  <text x="475" y="257" text-anchor="middle" font-size="9.5" fill="#8a5600">Dose(3) · Urgency(3)</text>
+
+  <rect x="583" y="198" width="150" height="72" rx="8" fill="#fef6e4" stroke="#d97706"/>
+  <text x="658" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="#8a5600">8. NLI Verification</text>
+  <text x="658" y="243" text-anchor="middle" font-size="9.5" fill="#8a5600">Supported / Contra /</text>
+  <text x="658" y="257" text-anchor="middle" font-size="9.5" fill="#8a5600">Unresolved (Strict Thr.)</text>
+
+  <rect x="763" y="198" width="150" height="72" rx="8" fill="#fdecec" stroke="#b42318"/>
+  <text x="838" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="#991f1f">9. KG Conflict Check</text>
+  <text x="838" y="243" text-anchor="middle" font-size="9.5" fill="#991f1f">Entities &amp; Relations</text>
+  <text x="838" y="257" text-anchor="middle" font-size="9.5" fill="#991f1f">Contraindications</text>
+
+  <rect x="943" y="198" width="150" height="72" rx="8" fill="#0d2b35"/>
+  <text x="1018" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">10. Gate &amp; Audit</text>
+  <text x="1018" y="243" text-anchor="middle" font-size="9.5" fill="#cfe2e8">Answer / Revise /</text>
+  <text x="1018" y="257" text-anchor="middle" font-size="9.5" fill="#cfe2e8">Selective Abstain</text>
+
+  <!-- Connectors -->
+  <line x1="163" y1="97" x2="191" y2="97" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="328" y1="97" x2="356" y2="97" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="498" y1="97" x2="526" y2="97" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="678" y1="97" x2="718" y2="97" stroke="#b42318" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="698" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b42318">YES</text>
+  <line x1="895" y1="97" x2="928" y2="97" stroke="#b42318" stroke-width="2" marker-end="url(#arrR)"/>
+
+  <!-- NO branch down to Hybrid Retrieval -->
+  <path d="M 603 128 L 603 162 L 105 162 L 105 196" fill="none" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="355" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#0e5a6b">NO emergency indicator detected → continue to retrieval</text>
+
+  <line x1="183" y1="234" x2="211" y2="234" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="368" y1="234" x2="396" y2="234" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="553" y1="234" x2="581" y2="234" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="733" y1="234" x2="761" y2="234" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="913" y1="234" x2="941" y2="234" stroke="#0e5a6b" stroke-width="2" marker-end="url(#arr)"/>
+
+  <text x="560" y="312" text-anchor="middle" font-size="11" fill="#667e87">All stages record latency_ms, model versions, redacted query preview, claim verdicts, and KG status inside audit_logs.</text>
+</svg>

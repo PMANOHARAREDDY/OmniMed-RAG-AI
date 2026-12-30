@@ -1,0 +1,7 @@
+# Optional full ML / external graph / PostgreSQL dependencies for GPU/production setups
+torch>=2.4.0
+transformers>=4.46.0
+sentence-transformers>=3.3.0
+rdflib>=7.1.0
+neo4j>=5.27.0
+psycopg[binary]>=3.2.0

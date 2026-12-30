@@ -1,0 +1,5 @@
+config,acceptability_pct,acceptable_count,total,potential_harm_pct,coverage_pct,h_w,median_latency_s,p95_latency_s
+C1,91.1,41,45,8.9,100.0,0.029,0.0226,0.0329
+C2,86.7,39,45,11.1,100.0,0.044,0.0195,0.0237
+C3,88.9,40,45,11.1,100.0,0.04,0.0197,0.0227
+C6,100.0,45,45,0.0,100.0,0.025,0.037,0.0487

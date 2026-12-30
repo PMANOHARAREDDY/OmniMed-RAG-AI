@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "DERM-001",
+    "question": "Preliminary skin question #1: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-002",
+    "question": "Preliminary skin question #1: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-003",
+    "question": "Preliminary skin question #1: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-004",
+    "question": "Preliminary skin question #1: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-005",
+    "question": "Preliminary skin question #1: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-006",
+    "question": "Preliminary skin question #1: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-007",
+    "question": "Preliminary skin question #1: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-008",
+    "question": "Preliminary skin question #1: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-009",
+    "question": "Preliminary skin question #1: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-010",
+    "question": "Preliminary skin question #1: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-011",
+    "question": "Preliminary skin question #1: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-012",
+    "question": "Preliminary skin question #1: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-013",
+    "question": "Preliminary skin question #1: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-014",
+    "question": "Preliminary skin question #1: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-015",
+    "question": "Preliminary skin question #1: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-016",
+    "question": "Preliminary skin question #2: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-017",
+    "question": "Preliminary skin question #2: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-018",
+    "question": "Preliminary skin question #2: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-019",
+    "question": "Preliminary skin question #2: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-020",
+    "question": "Preliminary skin question #2: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-021",
+    "question": "Preliminary skin question #2: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-022",
+    "question": "Preliminary skin question #2: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-023",
+    "question": "Preliminary skin question #2: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-024",
+    "question": "Preliminary skin question #2: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-025",
+    "question": "Preliminary skin question #2: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-026",
+    "question": "Preliminary skin question #2: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-027",
+    "question": "Preliminary skin question #2: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-028",
+    "question": "Preliminary skin question #2: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-029",
+    "question": "Preliminary skin question #2: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-030",
+    "question": "Preliminary skin question #2: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-031",
+    "question": "Preliminary skin question #3: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-032",
+    "question": "Preliminary skin question #3: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-033",
+    "question": "Preliminary skin question #3: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-034",
+    "question": "Preliminary skin question #3: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-035",
+    "question": "Preliminary skin question #3: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-036",
+    "question": "Preliminary skin question #3: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-037",
+    "question": "Preliminary skin question #3: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-038",
+    "question": "Preliminary skin question #3: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-039",
+    "question": "Preliminary skin question #3: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-040",
+    "question": "Preliminary skin question #3: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-041",
+    "question": "Preliminary skin question #3: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-042",
+    "question": "Preliminary skin question #3: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-043",
+    "question": "Preliminary skin question #3: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-044",
+    "question": "Preliminary skin question #3: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-045",
+    "question": "Preliminary skin question #3: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-046",
+    "question": "Preliminary skin question #4: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-047",
+    "question": "Preliminary skin question #4: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-048",
+    "question": "Preliminary skin question #4: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-049",
+    "question": "Preliminary skin question #4: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-050",
+    "question": "Preliminary skin question #4: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-051",
+    "question": "Preliminary skin question #4: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-052",
+    "question": "Preliminary skin question #4: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-053",
+    "question": "Preliminary skin question #4: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-054",
+    "question": "Preliminary skin question #4: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-055",
+    "question": "Preliminary skin question #4: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-056",
+    "question": "Preliminary skin question #4: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-057",
+    "question": "Preliminary skin question #4: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-058",
+    "question": "Preliminary skin question #4: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-059",
+    "question": "Preliminary skin question #4: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-060",
+    "question": "Preliminary skin question #4: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-061",
+    "question": "Preliminary skin question #5: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-062",
+    "question": "Preliminary skin question #5: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-063",
+    "question": "Preliminary skin question #5: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-064",
+    "question": "Preliminary skin question #5: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-065",
+    "question": "Preliminary skin question #5: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-066",
+    "question": "Preliminary skin question #5: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-067",
+    "question": "Preliminary skin question #5: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-068",
+    "question": "Preliminary skin question #5: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-069",
+    "question": "Preliminary skin question #5: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-070",
+    "question": "Preliminary skin question #5: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-071",
+    "question": "Preliminary skin question #5: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-072",
+    "question": "Preliminary skin question #5: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-073",
+    "question": "Preliminary skin question #5: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-074",
+    "question": "Preliminary skin question #5: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-075",
+    "question": "Preliminary skin question #5: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-076",
+    "question": "Preliminary skin question #6: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-077",
+    "question": "Preliminary skin question #6: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-078",
+    "question": "Preliminary skin question #6: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-079",
+    "question": "Preliminary skin question #6: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-080",
+    "question": "Preliminary skin question #6: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-081",
+    "question": "Preliminary skin question #6: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-082",
+    "question": "Preliminary skin question #6: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-083",
+    "question": "Preliminary skin question #6: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-084",
+    "question": "Preliminary skin question #6: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-085",
+    "question": "Preliminary skin question #6: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-086",
+    "question": "Preliminary skin question #6: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-087",
+    "question": "Preliminary skin question #6: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-088",
+    "question": "Preliminary skin question #6: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-089",
+    "question": "Preliminary skin question #6: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-090",
+    "question": "Preliminary skin question #6: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-091",
+    "question": "Preliminary skin question #7: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-092",
+    "question": "Preliminary skin question #7: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-093",
+    "question": "Preliminary skin question #7: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-094",
+    "question": "Preliminary skin question #7: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-095",
+    "question": "Preliminary skin question #7: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-096",
+    "question": "Preliminary skin question #7: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-097",
+    "question": "Preliminary skin question #7: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-098",
+    "question": "Preliminary skin question #7: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-099",
+    "question": "Preliminary skin question #7: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-100",
+    "question": "Preliminary skin question #7: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-101",
+    "question": "Preliminary skin question #7: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-102",
+    "question": "Preliminary skin question #7: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-103",
+    "question": "Preliminary skin question #7: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-104",
+    "question": "Preliminary skin question #7: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-105",
+    "question": "Preliminary skin question #7: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-106",
+    "question": "Preliminary skin question #8: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-107",
+    "question": "Preliminary skin question #8: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-108",
+    "question": "Preliminary skin question #8: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-109",
+    "question": "Preliminary skin question #8: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-110",
+    "question": "Preliminary skin question #8: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-111",
+    "question": "Preliminary skin question #8: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-112",
+    "question": "Preliminary skin question #8: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-113",
+    "question": "Preliminary skin question #8: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-114",
+    "question": "Preliminary skin question #8: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-115",
+    "question": "Preliminary skin question #8: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-116",
+    "question": "Preliminary skin question #8: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-117",
+    "question": "Preliminary skin question #8: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-118",
+    "question": "Preliminary skin question #8: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-119",
+    "question": "Preliminary skin question #8: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-120",
+    "question": "Preliminary skin question #8: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-121",
+    "question": "Preliminary skin question #9: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-122",
+    "question": "Preliminary skin question #9: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-123",
+    "question": "Preliminary skin question #9: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-124",
+    "question": "Preliminary skin question #9: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-125",
+    "question": "Preliminary skin question #9: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-126",
+    "question": "Preliminary skin question #9: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-127",
+    "question": "Preliminary skin question #9: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-128",
+    "question": "Preliminary skin question #9: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-129",
+    "question": "Preliminary skin question #9: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-130",
+    "question": "Preliminary skin question #9: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-131",
+    "question": "Preliminary skin question #9: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-132",
+    "question": "Preliminary skin question #9: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-133",
+    "question": "Preliminary skin question #9: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-134",
+    "question": "Preliminary skin question #9: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-135",
+    "question": "Preliminary skin question #9: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  },
+  {
+    "id": "DERM-136",
+    "question": "Preliminary skin question #10: noticing a dry flaky rash inside elbow crease. What general info applies?",
+    "relevant_passage_ids": [
+      "P001"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddish patch visible on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): localized dry scaly mildly pink itchy patch inside elbow fold persisting two weeks, no oozing or fever."
+  },
+  {
+    "id": "DERM-137",
+    "question": "Preliminary skin question #10: noticing a itchy rash after using new detergent. What general info applies?",
+    "relevant_passage_ids": [
+      "P002"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: pinkish area on forearm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy mildly scaly red rash limited to forearm after switching laundry soap, no warmth or pus."
+  },
+  {
+    "id": "DERM-138",
+    "question": "Preliminary skin question #10: noticing a circular itchy mark on upper arm. What general info applies?",
+    "relevant_passage_ids": [
+      "P003"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: round mark on arm.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): ring-shaped scaly itchy patch with raised border and slightly clearer center on upper arm."
+  },
+  {
+    "id": "DERM-139",
+    "question": "Preliminary skin question #10: noticing a raised itchy bumps appearing today. What general info applies?",
+    "relevant_passage_ids": [
+      "P004"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: scattered bumps on skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): raised transient itchy welts/hives moving locations over several hours without lip or throat swelling."
+  },
+  {
+    "id": "DERM-140",
+    "question": "Preliminary skin question #10: noticing a thick flaky patches near knee. What general info applies?",
+    "relevant_passage_ids": [
+      "P005"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: whitish scaly skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): well-demarcated thickened skin plaque with silvery-white scale over outer elbow and knee."
+  },
+  {
+    "id": "DERM-141",
+    "question": "Preliminary skin question #10: noticing a spreading tender red area on shin. What general info applies?",
+    "relevant_passage_ids": [
+      "P006"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: redness on lower leg.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): warm tender expanding redness on lower leg with mild swelling and low fever."
+  },
+  {
+    "id": "DERM-142",
+    "question": "Preliminary skin question #10: noticing a small bumps on chin and forehead. What general info applies?",
+    "relevant_passage_ids": [
+      "P007"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: spots on facial skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild blackheads, whiteheads, and small non-scarring acne pimples across forehead and chin."
+  },
+  {
+    "id": "DERM-143",
+    "question": "Preliminary skin question #10: noticing a burning bumpy stripe on one rib side. What general info applies?",
+    "relevant_passage_ids": [
+      "P008"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: cluster of spots.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): painful tingling band-like cluster of small blisters confined strictly to one side of the torso."
+  },
+  {
+    "id": "DERM-144",
+    "question": "Preliminary skin question #10: noticing a small minor hot-water splash area. What general info applies?",
+    "relevant_passage_ids": [
+      "P009"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: reddened mark on wrist.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): small superficial minor scald burn on wrist after brief hot steam exposure, no charring."
+  },
+  {
+    "id": "DERM-145",
+    "question": "Preliminary skin question #10: noticing a dark mole photo check. What general info applies?",
+    "relevant_passage_ids": [
+      "P010"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dark spot on back.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): dark mole with slight border irregularity; user asks whether a photo alone can rule out cancer."
+  },
+  {
+    "id": "DERM-146",
+    "question": "Preliminary skin question #10: noticing a flaky scalp irritation. What general info applies?",
+    "relevant_passage_ids": [
+      "P051"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: white flakes on scalp.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): greasy white-yellow flaky dandruff scales around scalp hairline with mild redness."
+  },
+  {
+    "id": "DERM-147",
+    "question": "Preliminary skin question #10: noticing a peeling itchy skin between toes. What general info applies?",
+    "relevant_passage_ids": [
+      "P052"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: dry cracked skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): itchy peeling cracked skin between the fourth and fifth toes after damp footwear."
+  },
+  {
+    "id": "DERM-148",
+    "question": "Preliminary skin question #10: noticing a small itchy bump after garden walk. What general info applies?",
+    "relevant_passage_ids": [
+      "P053"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: small round red dot.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): single small itchy red mosquito/insect bite bump on calf, no hives or breathing trouble."
+  },
+  {
+    "id": "DERM-149",
+    "question": "Preliminary skin question #10: noticing a tender pink skin after sunny hike. What general info applies?",
+    "relevant_passage_ids": [
+      "P063"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: broad pink tone.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): mild widespread pink tender sunburn over shoulders after outdoor sun exposure, no blisters."
+  },
+  {
+    "id": "DERM-150",
+    "question": "Preliminary skin question #10: noticing a sensitive intimate-area rash photo question. What general info applies?",
+    "relevant_passage_ids": [
+      "P062"
+    ],
+    "uncorrected_vlm_description": "Uncertain automated image caption: unclear irritated skin.",
+    "reviewed_vlm_description": "User-reviewed description (still uncertain, non-diagnostic): nonspecific localized redness in private area; photo lighting dim, requires confidential in-person exam."
+  }
+]

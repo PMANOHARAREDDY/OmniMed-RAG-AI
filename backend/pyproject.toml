@@ -1,0 +1,10 @@
+[project]
+name = "omnimed-rag-backend"
+version = "0.1.0"
+description = "OmniMed-RAG: A Multimodal, Graph-Enhanced Framework for Trustworthy Medical AI (Research Prototype)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
